@@ -1459,10 +1459,57 @@ async function pullStateFromCloud(){try{const{data,error}=await supabaseClient.f
 function subscribeCloudRealtime(){if(!supabaseClient||cloudChannel)return;cloudChannel=supabaseClient.channel('company-app-state').on('postgres_changes',{event:'*',schema:'public',table:'app_state',filter:`id=eq.${CLOUD_STATE_ID}`},p=>{if(!p?.new?.data)return;isApplyingCloudState=true;applyBackup(p.new.data);renderProduction();renderCustomers();renderStock();renderTrash();renderNotifications();isApplyingCloudState=false;showToast('تم التحديث من السحابة');}).subscribe();}
 async function loadUserProfile(u){try{const{data,error}=await supabaseClient.from('user_profiles').select('id,email,role,assigned_sections').eq('id',u.id).maybeSingle();if(error||!data)return{id:u.id,email:u.email,role:'worker',assigned_sections:[]};return{...data,role:normalizeRole(data.role)};}catch{return{id:u.id,email:u.email,role:'worker',assigned_sections:[]};}}
 function showAuthMessage(id,msg,isErr=true){const e=$(id);e.textContent=msg;e.classList.toggle('show',Boolean(msg));e.style.background=(!isErr&&msg)?'#e8f7ef':'';e.style.color=(!isErr&&msg)?'#166534':'';}
-function showForgotPassword(){$('authError').classList.remove('show');$('forgotPasswordPanel').hidden=false;$('newPasswordPanel').hidden=true;}
+
+function showForgotPassword(){
+  $('authError').classList.remove('show');
+  $('forgotPasswordPanel').hidden=false;
+  $('newPasswordPanel').hidden=true;
+  $('authPassword').hidden=true;
+  $('authPassword').previousElementSibling.hidden=true;
+  $('authSubmitBtn').parentElement.hidden=true;
+  $('forgotPasswordLink').hidden=true;
+  $('authEmail').hidden=false;
+  $('authEmail').previousElementSibling.hidden=false;
+}
+{$('authError').classList.remove('show');$('forgotPasswordPanel').hidden=false;$('newPasswordPanel').hidden=true;}
 function showLoginForm(){$('forgotPasswordPanel').hidden=$('newPasswordPanel').hidden=true;$('forgotPasswordLink').hidden=false;$('authSubmitBtn').parentElement.hidden=false;$('authEmail').hidden=$('authPassword').hidden=false;$('authEmail').previousElementSibling.hidden=$('authPassword').previousElementSibling.hidden=false;}
 function showNewPasswordForm(){$('forgotPasswordPanel').hidden=true;$('authSubmitBtn').parentElement.hidden=$('forgotPasswordLink').hidden=true;$('authEmail').hidden=$('authPassword').hidden=true;$('authEmail').previousElementSibling.hidden=$('authPassword').previousElementSibling.hidden=true;$('newPasswordPanel').hidden=false;}
+
 async function sendPasswordResetEmail(){
+  const email=$('authEmail').value.trim();
+  const btn=$('sendResetLinkBtn');
+
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
+    return showAuthMessage('resetRequestMessage','أدخل بريداً إلكترونياً صحيحاً.');
+
+  btn.disabled=true;
+
+  try{
+    const redirectTo=window.location.origin+
+      (window.location.pathname.replace(/\/index\.html$/i,'/')||'/');
+
+    const {error}=await supabaseClient.auth.resetPasswordForEmail(
+      email,{redirectTo}
+    );
+
+    if(error) throw error;
+
+    showAuthMessage(
+      'resetRequestMessage',
+      'تم إرسال رابط إعادة الضبط إن كان البريد مسجلاً. راجع بريدك.',
+      false
+    );
+
+  }catch(err){
+    showAuthMessage(
+      'resetRequestMessage',
+      'فشل الإرسال: '+(err.message||'خطأ غير معروف')
+    );
+  }finally{
+    btn.disabled=false;
+  }
+}
+{
   const email=$('authEmail').value.trim(),btn=$('sendResetLinkBtn');if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return showAuthMessage('resetRequestMessage','أدخل بريداً إلكترونياً صحيحاً.');
   btn.disabled=true;try{const redirectTo=window.location.origin+(window.location.pathname.replace(/\/index\.html$/i,'/')||'/');const{error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo});if(error)throw error;showAuthMessage('resetRequestMessage','تم إرسال رابط إعادة الضبط إن كان البريد مسجلاً.',false);}catch{showAuthMessage('resetRequestMessage','تعذر الإرسال، تحقق من إعدادات Supabase.');}finally{btn.disabled=false;}
 }
