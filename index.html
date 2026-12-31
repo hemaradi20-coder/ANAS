@@ -1480,15 +1480,18 @@ async function sendPasswordResetEmail(){
   const email=$('authEmail').value.trim();
   const btn=$('sendResetLinkBtn');
 
+  showAuthMessage('resetRequestMessage','');
+
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
     return showAuthMessage('resetRequestMessage','أدخل بريداً إلكترونياً صحيحاً.');
+
+  if(!supabaseClient)
+    return showAuthMessage('resetRequestMessage','الربط مع Supabase غير مهيأ بعد. أعد تحميل الصفحة.');
 
   btn.disabled=true;
 
   try{
-    const redirectTo=window.location.origin+
-      (window.location.pathname.replace(/\/index\.html$/i,'/')||'/');
-
+    const redirectTo=new URL('./',window.location.href).href;
     const {error}=await supabaseClient.auth.resetPasswordForEmail(
       email,{redirectTo}
     );
@@ -1497,14 +1500,13 @@ async function sendPasswordResetEmail(){
 
     showAuthMessage(
       'resetRequestMessage',
-      'تم إرسال رابط إعادة الضبط إن كان البريد مسجلاً. راجع بريدك.',
+      'تم إرسال طلب إعادة الضبط إلى Supabase. راجع Inbox و Spam (وإذا لم تصل فالمشكلة من SMTP/حد الإرسال في Supabase).',
       false
     );
-
   }catch(err){
     showAuthMessage(
       'resetRequestMessage',
-      'فشل الإرسال: '+(err.message||'خطأ غير معروف')
+      'فشل الإرسال: '+(err?.message||'خطأ غير معروف')
     );
   }finally{
     btn.disabled=false;
