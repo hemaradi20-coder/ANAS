@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl" style="--bg-scrim: 0.05; --bg-opacity: 1;"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>شركة - نظام إدارة التشغيل</title>
+<title>( المصنع ) - نظام إدارة التشغيل</title>
 <style>
 :root{
   --bg:#f4f6fa;--panel:#fff;--col-bg:#edf0f6;--col-border:#e3e7ef;--cust-bg:#eef2f8;
@@ -73,7 +73,7 @@ main{max-width:1500px;margin:auto;padding:20px}
 .count{font-size:11px;color:var(--muted);background:var(--chip-bg);padding:3px 7px;border-radius:20px;flex:0 0 auto}
 .icon-btn{display:inline-flex;align-items:center;justify-content:center;height:26px;min-width:26px;padding:0 6px;border-radius:7px;background:var(--panel);border:1px solid var(--line);color:var(--ink);font-size:12px;font-weight:700}
 .col-menu-wrap{position:relative}
-.col-menu{display:none;position:absolute;top:31px;left:0;min-width:128px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 28px #17203324;padding:5px;z-index:15}
+.col-menu{display:none;position:absolute;top:31px;left:0;min-width:148px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 28px #17203324;padding:5px;z-index:15}
 .col-menu.open{display:flex;flex-direction:column;gap:2px}
 .col-menu button{width:100%;text-align:right;background:transparent;padding:7px 10px;border-radius:7px;font-size:12px}
 .col-menu button:hover{background:var(--chip-bg)}
@@ -83,8 +83,8 @@ main{max-width:1500px;margin:auto;padding:20px}
 .column.collapsed .col-menu{left:50%;transform:translateX(-50%);top:34px}
 .column.collapsed .col-title{writing-mode:vertical-rl;max-height:150px;font-size:13px;padding:4px 0}
 .column.collapsed .cards{display:none}
-.col-tools{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .task{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px;box-shadow:0 2px 6px #17203308}
+.task.pending-delete{border-color:var(--amber);background:#fffdf7}
 .task.dragging-task{opacity:.45;transform:scale(.98)}
 .task.task-insert-before{border-top:3px solid var(--blue)}
 .task-drag-row{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:-2px 0 7px}
@@ -98,6 +98,7 @@ main{max-width:1500px;margin:auto;padding:20px}
 .age-tag{font-size:10px;color:var(--muted);padding:3px 7px;border-radius:999px;border:0}
 .meta-row{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 7px}
 .meta-chip{display:inline-flex;align-items:center;gap:4px;font-size:11px;border-radius:999px;padding:2px 8px}
+.pending-chip{background:#fff4e6;color:#9a3412;border-color:#fdba74;font-weight:700}
 .color-dot{width:9px;height:9px;border-radius:50%;border:1px solid #0002}
 .sizes-line{font-size:11px;padding:6px;border-radius:7px;margin-top:7px;border:0}
 .order-top-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 8px;font-size:12px}
@@ -196,17 +197,24 @@ main{max-width:1500px;margin:auto;padding:20px}
 .history-entry{border-right:4px solid var(--blue)}
 .history-entry small{color:var(--muted)}
 .user-pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:var(--soft);color:var(--blue);font-size:12px;font-weight:700}
+.password-row{display:flex;flex-direction:row;align-items:stretch;gap:8px;width:100%}
+.password-row input{flex:1 1 auto;min-width:0;margin:0}
+.toggle-pass-btn{flex:0 0 44px;width:44px;min-width:44px;padding:0;margin:0;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:9px;background:var(--btn-bg);cursor:pointer}
+.board{scrollbar-width:none !important;-ms-overflow-style:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.board::-webkit-scrollbar{display:none !important}
+.board.is-mouse-dragging{cursor:grabbing;scroll-behavior:auto}
+.board.is-mouse-dragging *{cursor:grabbing !important}
 @media(max-width:600px){
   header{padding:12px}main{padding:14px}.heading h1{font-size:20px}
   .column{flex-basis:225px;width:225px}.column.collapsed{flex-basis:60px;width:60px}.stat{flex:1;min-width:105px}
 }
 </style>
 </head>
-<body class=""><script type="application/json" id="app-embedded-data">{"version": 7, "exportedAt": "2026-12-31T08:26:00.000Z", "activePage": "custom:p1798697611022", "sections": [{"id": "s0", "name": "أوامر التشغيل", "hidden": false, "collapsed": false}, {"id": "s2", "name": "معلق تفصيل", "hidden": false, "collapsed": false}, {"id": "s1798462786003", "name": "تجهيز", "hidden": false, "collapsed": false}, {"id": "s3", "name": "تفصيل", "hidden": false, "collapsed": false}, {"id": "s4", "name": "معلق فندي", "hidden": false, "collapsed": false}, {"id": "s5", "name": "فندي", "hidden": false, "collapsed": false}, {"id": "s6", "name": "تجميع", "hidden": false, "collapsed": false}, {"id": "s8", "name": "عامل 2", "hidden": false, "collapsed": false}, {"id": "s9", "name": "عامل 3", "hidden": false, "collapsed": false}, {"id": "s10", "name": "عامل 4", "hidden": false, "collapsed": false}, {"id": "s11", "name": "عامل 5", "hidden": false, "collapsed": false}, {"id": "s12", "name": "الكنترول", "hidden": false, "collapsed": false}, {"id": "s13", "name": "التسليم", "hidden": false, "collapsed": false}, {"id": "s7", "name": "علام", "hidden": false, "collapsed": false}], "tasks": [], "customers": [], "orders": [], "stock": [], "customPages": [{"id": "p1798697611022", "name": "خط", "sections": [], "tasks": [], "emptyTemplate": true}], "pageTitles": {"production": "التشغيل", "customers": "طلبات العملاء", "stock": "المخزن"}, "colors": ["أسود", "بني", "أبيض", "بيج", "نبيتي", "فاميه"], "driveLinks": {"ff44": "https://drive.google.com/file/d/1Su4C3jGUw9oIomdCnWQt_5iYkj9W4u7_/view?usp=drive_link", "ft-011": "https://drive.google.com/drive/folders/1c_jI9I76z7PxDPyIGxhOsbkpdetFad3V?usp=drive_link"}, "trash": [{"id": "tr1798697594959_0ho", "type": "customer", "deletedAt": "٣١‏/١٢‏/٢٠٢٦، ٨:١٣:١٤ ص", "payload": {"id": "c1798697582135", "name": "انور"}}], "notifications": [{"id": "n1798697611023", "text": "تمت إضافة واجهة «خط»", "time": "٠٨:١٣ ص"}, {"id": "n1798697594960", "text": "تم نقل قسم العملاء «انور» للسلة", "time": "٠٨:١٣ ص"}, {"id": "n1798697582135", "text": "تم حفظ العميل «انور»", "time": "٠٨:١٣ ص"}, {"id": "n1798688741573", "text": "تمت إزالة خلفية الصفحة", "time": "٠٥:٤٥ ص"}, {"id": "n1798688718549", "text": "تم تحديث خلفية الصفحة", "time": "٠٥:٤٥ ص"}, {"id": "n1798687846532", "text": "تم حفظ نسخة HTML", "time": "٠٥:٣٠ ص"}, {"id": "n1798687465251", "text": "تم حفظ نسخة HTML", "time": "٠٥:٢٤ ص"}, {"id": "n1798687423180", "text": "تم تفريغ سلة المحذوفات", "time": "٠٥:٢٣ ص"}], "pageBg": {"url": "", "scrim": 0.55, "opacity": 1}}</script>
-<div id="pageBgLayer" class="page-bg-layer" aria-hidden="true" style=""></div>
+<body class=""><script type="application/json" id="app-embedded-data">{"version": 7, "exportedAt": "2026-12-31T08:26:00.000Z", "activePage": "custom:p1798697611022", "sections": [{"id": "s0", "name": "أوامر التشغيل", "hidden": false, "collapsed": false}, {"id": "s2", "name": "معلق تفصيل", "hidden": false, "collapsed": false}, {"id": "s1798462786003", "name": "تجهيز", "hidden": false, "collapsed": false}, {"id": "s3", "name": "تفصيل", "hidden": false, "collapsed": false}, {"id": "s4", "name": "معلق فندي", "hidden": false, "collapsed": false}, {"id": "s5", "name": "فندي", "hidden": false, "collapsed": false}, {"id": "s6", "name": "تجميع", "hidden": false, "collapsed": false}, {"id": "s8", "name": "عامل 2", "hidden": false, "collapsed": false}, {"id": "s9", "name": "عامل 3", "hidden": false, "collapsed": false}, {"id": "s10", "name": "عامل 4", "hidden": false, "collapsed": false}, {"id": "s11", "name": "عامل 5", "hidden": false, "collapsed": false}, {"id": "s12", "name": "الكنترول", "hidden": false, "collapsed": false}, {"id": "s13", "name": "التسليم", "hidden": false, "collapsed": false}, {"id": "s7", "name": "علام", "hidden": false}], "tasks": [], "customers": [], "orders": [], "stock": [], "customPages": [{"id": "p1798697611022", "name": "خط", "sections": [], "tasks": [], "emptyTemplate": true}], "pageTitles": {"production": "التشغيل", "customers": "طلبات العملاء", "stock": "المخزن"}, "colors": ["أسود", "بني", "أبيض", "بيج", "نبيتي", "فاميه"], "driveLinks": {"ff44": "https://drive.google.com/file/d/1Su4C3jGUw9oIomdCnWQt_5iYkj9W4u7_/view?usp=drive_link", "ft-011": "https://drive.google.com/drive/folders/1c_jI9I76z7PxDPyIGxhOsbkpdetFad3V?usp=drive_link"}, "trash": [{"id": "tr1798697594959_0ho", "type": "customer", "deletedAt": "٣١‏/١٢‏/٢٠٢٦، ٨:١٣:١٤ ص", "payload": {"id": "c1798697582135", "name": "انور"}}], "deleteRequests": [], "notifications": [{"id": "n1798697611023", "text": "تمت إضافة واجهة «خط»", "time": "٠٨:١٣ ص"}, {"id": "n1798697594960", "text": "تم نقل قسم العملاء «انور» للسلة", "time": "٠٨:١٣ ص"}, {"id": "n1798697582135", "text": "تم حفظ العميل «انور»", "time": "٠٨:١٣ ص"}, {"id": "n1798688741573", "text": "تمت إزالة خلفية الصفحة", "time": "٠٥:٤٥ ص"}, {"id": "n1798688718549", "text": "تم تحديث خلفية الصفحة", "time": "٠٥:٤٥ ص"}, {"id": "n1798687846532", "text": "تم حفظ نسخة HTML", "time": "٠٥:٣٠ ص"}, {"id": "n1798687465251", "text": "تم حفظ نسخة HTML", "time": "٠٥:٢٤ ص"}, {"id": "n1798687423180", "text": "تم تفريغ سلة المحذوفات", "time": "٠٥:٢٣ ص"}], "pageBg": {"url": "", "scrim": 0.55, "opacity": 1}}</script>
+<div id="pageBgLayer" class="page-bg-layer" aria-hidden="true"></div>
 <div id="pageBgScrim" class="page-bg-scrim" aria-hidden="true" style="opacity: 0.05;"></div>
 <header>
-  <div class="brand"><span class="logo">شركة</span></div>
+  <div class="brand"><span class="logo">المصنع</span></div>
   <div class="top-actions">
     <span id="currentUserBadge" class="user-pill">مدير</span>
     <button type="button" id="themeToggleBtn" onclick="toggleTheme()" aria-pressed="false">🌙 داكن</button>
@@ -215,25 +223,25 @@ main{max-width:1500px;margin:auto;padding:20px}
       <div class="top-menu" id="topMenu">
         <button type="button" onclick="openReportsModal()"><span>تقارير الموظفين</span></button>
         <button type="button" onclick="openActivityLog()"><span>سجل النشاط</span><span class="count" id="activityLogCount">8</span></button>
-        <button type="button" onclick="openTrashModal()"><span>سلة المحذوفات</span><span class="count" id="trashCountBadge">1</span></button>
-        <button type="button" onclick="openBgModal()">خلفية الصفحة</button>
-        <hr>
-        <button type="button" onclick="exportHtmlSnapshot();closeTopMenu()">حفظ HTML</button>
-        <button type="button" onclick="exportBackupJson();closeTopMenu()">تصدير JSON</button>
-        <button type="button" onclick="triggerImportBackup();closeTopMenu()">استيراد JSON</button>
-        <button type="button" id="inviteBtn" onclick="openInviteModal();closeTopMenu()">＋ دعوة موظف</button>
+        <button type="button" id="trashMenuBtn" onclick="openTrashModal()"><span>سلة المحذوفات / الطلبات</span><span class="count" id="trashCountBadge">1</span></button>
+        <button type="button" data-perm="devtools" onclick="openBgModal()">خلفية الصفحة</button>
+        <hr data-perm="devtools">
+        <button type="button" data-perm="devtools" onclick="exportHtmlSnapshot();closeTopMenu()">حفظ HTML</button>
+        <button type="button" data-perm="devtools" onclick="exportBackupJson();closeTopMenu()">تصدير JSON</button>
+        <button type="button" data-perm="devtools" onclick="triggerImportBackup();closeTopMenu()">استيراد JSON</button>
+        <button type="button" id="inviteBtn" data-perm="devtools" onclick="openInviteModal();closeTopMenu()">＋ دعوة موظف</button>
         <hr>
         <button type="button" class="danger" id="logoutBtn" onclick="signOutCloud();closeTopMenu()">خروج</button>
       </div>
     </div>
-    <input id="backupFileInput" type="file" accept=".json,application/json" hidden="" onchange="handleImportBackup(event)">
+    <input id="backupFileInput" type="file" accept=".json,application/json" hidden onchange="handleImportBackup(event)">
   </div>
 </header>
 
 <main>
   <nav class="page-nav">
-    <select id="pageSelect" class="page-select" onchange="handlePageSelectChange(this.value)"><option value="production">التشغيل</option><option value="customers">طلبات العملاء</option><option value="stock">المخزن</option><option value="custom:p1798697611022">خط</option><option value="__add_new_page__">＋ إضافة واجهة جديدة...</option></select>
-    <div class="col-menu-wrap" id="pageMenuWrap">
+    <select id="pageSelect" class="page-select" onchange="handlePageSelectChange(this.value)"></select>
+    <div class="col-menu-wrap" id="pageMenuWrap" data-perm="devtools">
       <button type="button" class="icon-btn" id="pageMenuBtn" onclick="togglePageMenu(event)" title="خيارات الواجهة" style="width:36px;height:36px;font-size:18px;border-radius:10px">⋮</button>
       <div class="col-menu" id="pageMenu" style="min-width:170px;top:42px;left:0">
         <button type="button" onclick="closePageMenu();openRenamePageModal()">تعديل الاسم</button>
@@ -243,31 +251,26 @@ main{max-width:1500px;margin:auto;padding:20px}
     </div>
   </nav>
 
-  <div id="page-production" class="app-page" hidden="">
-    <div class="heading">
-    </div>
+  <div id="page-production" class="app-page" hidden>
+    <div class="heading"></div>
     <div class="summary">
       <div class="stat"><b id="sectionCount">14</b><span class="muted">عدد الأقسام</span></div>
       <div class="stat"><b id="taskCount">0</b><span class="muted">إجمالي الكروت</span></div>
       <div class="stat"><b id="doneCount">0</b><span class="muted">مهام مكتملة</span></div>
     </div>
-    <div id="board" class="board"><div class="lane"><section class="column" data-section-id="s0"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="أوامر التشغيل">أوامر التشغيل</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s0')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s0',event)">⋮</button><div class="col-menu" data-menu-for="s0"><button type="button" onclick="editSection('s0');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s0'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s0','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s2"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="معلق تفصيل">معلق تفصيل</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s2')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s2',event)">⋮</button><div class="col-menu" data-menu-for="s2"><button type="button" onclick="editSection('s2');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s2'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s2','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s1798462786003"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="تجهيز">تجهيز</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s1798462786003')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s1798462786003',event)">⋮</button><div class="col-menu" data-menu-for="s1798462786003"><button type="button" onclick="editSection('s1798462786003');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s1798462786003'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s1798462786003','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s3"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="تفصيل">تفصيل</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s3')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s3',event)">⋮</button><div class="col-menu" data-menu-for="s3"><button type="button" onclick="editSection('s3');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s3'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s3','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s4"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="معلق فندي">معلق فندي</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s4')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s4',event)">⋮</button><div class="col-menu" data-menu-for="s4"><button type="button" onclick="editSection('s4');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s4'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s4','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s5"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="فندي">فندي</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s5')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s5',event)">⋮</button><div class="col-menu" data-menu-for="s5"><button type="button" onclick="editSection('s5');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s5'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s5','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s6"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="تجميع">تجميع</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s6')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s6',event)">⋮</button><div class="col-menu" data-menu-for="s6"><button type="button" onclick="editSection('s6');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s6'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s6','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s8"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="عامل 2">عامل 2</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s8')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s8',event)">⋮</button><div class="col-menu" data-menu-for="s8"><button type="button" onclick="editSection('s8');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s8'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s8','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s9"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="عامل 3">عامل 3</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s9')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s9',event)">⋮</button><div class="col-menu" data-menu-for="s9"><button type="button" onclick="editSection('s9');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s9'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s9','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s10"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="عامل 4">عامل 4</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s10')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s10',event)">⋮</button><div class="col-menu" data-menu-for="s10"><button type="button" onclick="editSection('s10');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s10'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s10','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s11"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="عامل 5">عامل 5</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s11')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s11',event)">⋮</button><div class="col-menu" data-menu-for="s11"><button type="button" onclick="editSection('s11');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s11'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s11','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s12"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="الكنترول">الكنترول</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s12')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s12',event)">⋮</button><div class="col-menu" data-menu-for="s12"><button type="button" onclick="editSection('s12');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s12'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s12','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s13"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="التسليم">التسليم</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s13')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s13',event)">⋮</button><div class="col-menu" data-menu-for="s13"><button type="button" onclick="editSection('s13');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s13'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s13','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section><section class="column" data-section-id="s7"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="علام">علام</span><span class="count">0</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('s7')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('s7',event)">⋮</button><div class="col-menu" data-menu-for="s7"><button type="button" onclick="editSection('s7');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'s7'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('s7','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards"><div class="empty">لا توجد كروت</div></div></section></div></div>
+    <div id="board" class="board"></div>
   </div>
 
-  <div id="page-customers" class="app-page" hidden="">
-    <div class="heading">
-    </div>
+  <div id="page-customers" class="app-page" hidden>
+    <div class="heading"></div>
     <div id="customersBoard" class="board"><div class="lane"></div></div>
   </div>
 
-  <div id="page-stock" class="app-page" hidden="">
-    <div class="heading">
-    </div>
+  <div id="page-stock" class="app-page" hidden>
+    <div class="heading"></div>
     <div id="stockBoard" class="board"><div class="lane"><div class="empty">لا توجد موديلات مسجلة بالمخزن</div></div></div>
   </div>
-  <div id="customPagesContainer"><div id="page-custom-p1798697611022" class="app-page">
-      <div class="board"><div class="lane"><div class="empty">لا توجد أقسام بعد — استخدم قائمة الثلاث نقاط (⋮) لإضافة قسم</div></div></div>
-    </div></div>
+  <div id="customPagesContainer"></div>
 </main>
 
 <!-- نافذة تقارير الموظفين -->
@@ -291,24 +294,25 @@ main{max-width:1500px;margin:auto;padding:20px}
         <span class="muted">مرتبة بالأقسام · أعلى قسم إنجازاً مميز باللون الأخضر</span>
       </div>
       <div class="ticker-box">
-        <div id="reportTickerTrack" class="ticker-track"><div class="ticker-row"><span class="ticker-name" title="تفصيل">تفصيل</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="فندي">فندي</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="تجميع">تجميع</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="عامل 2">عامل 2</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="عامل 3">عامل 3</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="عامل 4">عامل 4</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="عامل 5">عامل 5</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="الكنترول">الكنترول</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="التسليم">التسليم</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div><div class="ticker-row"><span class="ticker-name" title="علام">علام</span><div class="ticker-bar"><i style="width:0%"></i></div><span class="ticker-meta">0% (0/0)</span></div></div>
+        <div id="reportTickerTrack" class="ticker-track"></div>
       </div>
     </div>
-    <div id="reportsList" class="report-grid"><article class="report-card"><div class="report-card-head"><strong>تفصيل</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>فندي</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>تجميع</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>عامل 2</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>عامل 3</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>عامل 4</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>عامل 5</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>الكنترول</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>التسليم</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article><article class="report-card"><div class="report-card-head"><strong>علام</strong><span class="count">0 كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>0</b></span></div><div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div></article></div>
+    <div id="reportsList" class="report-grid"></div>
     <div class="modal-actions"><button type="button" onclick="closeModal('reportsModal')">إغلاق</button></div>
   </div>
 </div>
 
-<!-- نافذة سلة المحذوفات -->
+<!-- نافذة سلة المحذوفات وطلبات الحذف -->
 <div class="overlay" id="trashModal">
   <div class="modal" style="width:min(760px,100%)">
     <button type="button" class="close" onclick="closeModal('trashModal')">×</button>
-    <h3>سلة المحذوفات</h3>
-    <div class="activity-log-head">
+    <h3>سلة المحذوفات وطلبات الحذف</h3>
+    <div id="deleteRequestsSection" style="margin-bottom:16px"></div>
+    <div id="trashAdminControls" class="activity-log-head">
       <span class="muted">استعادة الأقسام والكروت والطلبات والموديلات المحذوفة</span>
       <button type="button" class="danger" onclick="emptyTrash()">تفريغ السلة</button>
     </div>
-    <div id="trashList" class="trash-grid"><article class="trash-card"><div class="trash-head"><strong>انور</strong><span class="trash-type">عميل</span></div><div class="muted">٣١‏/١٢‏/٢٠٢٦، ٨:١٣:١٤ ص</div><div class="task-actions" style="margin-top:10px"><button type="button" class="primary" onclick="restoreFromTrash('tr1798697594959_0ho')">استعادة</button><button type="button" class="danger" onclick="deleteTrashForever('tr1798697594959_0ho')">حذف نهائي</button></div></article></div>
+    <div id="trashList" class="trash-grid"></div>
     <div class="modal-actions"><button type="button" onclick="closeModal('trashModal')">إغلاق</button></div>
   </div>
 </div>
@@ -320,9 +324,9 @@ main{max-width:1500px;margin:auto;padding:20px}
     <h3>سجل النشاط</h3>
     <div class="activity-log-head">
       <span class="muted">آخر الحركات المسجلة في النظام</span>
-      <button type="button" class="danger" onclick="clearNotifications()">مسح السجل</button>
+      <button type="button" class="danger" data-perm="devtools" onclick="clearNotifications()">مسح السجل</button>
     </div>
-    <ul id="notifList" class="notif-list"><li class="notif-item"><span>تمت إضافة واجهة «خط»</span><span class="notif-time">٠٨:١٣ ص</span></li><li class="notif-item"><span>تم نقل قسم العملاء «انور» للسلة</span><span class="notif-time">٠٨:١٣ ص</span></li><li class="notif-item"><span>تم حفظ العميل «انور»</span><span class="notif-time">٠٨:١٣ ص</span></li><li class="notif-item"><span>تمت إزالة خلفية الصفحة</span><span class="notif-time">٠٥:٤٥ ص</span></li><li class="notif-item"><span>تم تحديث خلفية الصفحة</span><span class="notif-time">٠٥:٤٥ ص</span></li><li class="notif-item"><span>تم حفظ نسخة HTML</span><span class="notif-time">٠٥:٣٠ ص</span></li><li class="notif-item"><span>تم حفظ نسخة HTML</span><span class="notif-time">٠٥:٢٤ ص</span></li><li class="notif-item"><span>تم تفريغ سلة المحذوفات</span><span class="notif-time">٠٥:٢٣ ص</span></li></ul>
+    <ul id="notifList" class="notif-list"></ul>
     <div class="modal-actions"><button type="button" onclick="closeModal('activityLogModal')">إغلاق</button></div>
   </div>
 </div>
@@ -332,20 +336,17 @@ main{max-width:1500px;margin:auto;padding:20px}
   <div class="modal">
     <button type="button" class="close" onclick="closeModal('itemModal')">×</button>
     <h3 id="itemModalTitle">إضافة كارت مخزن</h3>
-
     <label for="itemName" id="itemNameLabel">اسم الموديل</label>
     <input id="itemName" maxlength="70" placeholder="اكتب الاسم" oninput="refreshDuplicateBanner()">
     <div id="itemDuplicateBanner" class="dup-banner" role="status"></div>
-
-    <div id="itemStatusWrap" hidden="">
+    <div id="itemStatusWrap" hidden>
       <label for="itemStatus">حالة التشغيل</label>
       <select id="itemStatus">
         <option value="new">جديد</option><option value="in_progress">قيد التنفيذ</option>
         <option value="paused">متوقف</option><option value="done">مكتمل</option>
       </select>
     </div>
-
-    <div id="itemCustomerWrap" hidden="">
+    <div id="itemCustomerWrap" hidden>
       <label for="itemCustomer">اسم العميل</label>
       <select id="itemCustomer"><option value="">بدون عميل</option></select>
       <div class="inline-add">
@@ -353,37 +354,31 @@ main{max-width:1500px;margin:auto;padding:20px}
         <button type="button" onclick="quickAddCustomer()">＋ إضافة</button>
       </div>
     </div>
-
     <label for="itemColor">اللون</label>
     <div class="select-row">
-      <select id="itemColor"><option value="">بدون لون</option><option value="أسود">أسود</option><option value="بني">بني</option><option value="أبيض">أبيض</option><option value="بيج">بيج</option><option value="نبيتي">نبيتي</option><option value="فاميه">فاميه</option></select>
+      <select id="itemColor"></select>
       <button type="button" class="remove-opt-btn" onclick="deleteSelectedColor()">حذف اللون</button>
     </div>
     <div class="inline-add">
       <input id="itemNewColor" maxlength="30" placeholder="لون جديد">
       <button type="button" onclick="quickAddColor()">＋ إضافة</button>
     </div>
-
     <label>المقاسات والكميات (عدد الأزواج)</label>
-    <div id="itemSizeFields" class="dynamic-sizes"><div class="size-field"><div class="size-field-head"><label>37</label><button type="button" class="remove-size-btn">×</button></div><input type="number" min="0" step="1" value="0"></div><div class="size-field"><div class="size-field-head"><label>38</label><button type="button" class="remove-size-btn">×</button></div><input type="number" min="0" step="1" value="0"></div><div class="size-field"><div class="size-field-head"><label>39</label><button type="button" class="remove-size-btn">×</button></div><input type="number" min="0" step="1" value="0"></div><div class="size-field"><div class="size-field-head"><label>40</label><button type="button" class="remove-size-btn">×</button></div><input type="number" min="0" step="1" value="0"></div><div class="size-field"><div class="size-field-head"><label>41</label><button type="button" class="remove-size-btn">×</button></div><input type="number" min="0" step="1" value="0"></div></div>
+    <div id="itemSizeFields" class="dynamic-sizes"></div>
     <div class="add-size-row">
       <input id="itemNewSize" type="number" min="1" step="1" placeholder="مثال: 35 أو 43">
       <button type="button" onclick="addItemSize()">＋ إضافة مقاس</button>
     </div>
     <div class="total-box">الإجمالي: <span id="itemTotal">0</span></div>
-
     <label for="itemImage">صورة الفردة / الموديل</label>
     <input id="itemImage" type="file" accept="image/*" onchange="previewItemImage(event)">
-    <img id="itemPreview" class="image-preview" alt="معاينة الصورة" src="" style="display: none;">
-
+    <img id="itemPreview" class="image-preview" alt="معاينة الصورة">
     <label for="itemDriveUrl">رابط فولدر رسمة الليزر (Google Drive)</label>
     <input id="itemDriveUrl" type="url" inputmode="url" placeholder="https://drive.google.com/drive/folders/...">
-
-    <div id="itemNotesWrap" hidden="">
+    <div id="itemNotesWrap" hidden>
       <label for="itemNotes">ملاحظات</label>
       <textarea id="itemNotes"></textarea>
     </div>
-
     <div class="modal-actions">
       <button type="button" class="primary" onclick="saveItemForm()">حفظ</button>
       <button type="button" onclick="closeModal('itemModal')">إلغاء</button>
@@ -395,7 +390,7 @@ main{max-width:1500px;margin:auto;padding:20px}
 <div class="overlay" id="sectionModal">
   <div class="modal">
     <button type="button" class="close" onclick="closeModal('sectionModal')">×</button>
-    <h3 id="sectionModalTitle">إضافة قسم في «خط»</h3>
+    <h3 id="sectionModalTitle">إضافة قسم</h3>
     <label for="sectionName">اسم القسم</label>
     <input id="sectionName" maxlength="40" placeholder="اكتب اسم القسم">
     <div class="modal-actions">
@@ -464,12 +459,13 @@ main{max-width:1500px;margin:auto;padding:20px}
 <div class="overlay" id="inviteModal">
   <div class="modal">
     <button type="button" class="close" onclick="closeModal('inviteModal')">×</button>
-    <h3>دعوة موظف عبر البريد الإلكتروني</h3>
+    <h3>دعوة عضو عبر البريد الإلكتروني</h3>
     <label for="inviteEmail">البريد الإلكتروني</label>
     <input id="inviteEmail" type="email" autocomplete="email" placeholder="worker@gmail.com">
     <label for="inviteRole">الدور الوظيفي</label>
     <select id="inviteRole">
-      <option value="worker">موظف</option>
+      <option value="staff">موظف</option>
+      <option value="supervisor">مشرف</option>
       <option value="admin">مدير</option>
     </select>
     <div id="inviteFeedback" class="muted" style="margin-top:10px"></div>
@@ -486,23 +482,17 @@ main{max-width:1500px;margin:auto;padding:20px}
     <button type="button" class="close" onclick="closeModal('bgModal')">×</button>
     <h3>خلفية الصفحة</h3>
     <div class="muted">تظهر الخلفية أسفل الأقسام والكروت مع طبقة تباين لسهولة القراءة.</div>
-
     <label>صور طبيعية جاهزة (من جوجل / Unsplash)</label>
     <div id="bgPresetsGrid" class="bg-presets"></div>
-
     <label for="bgUrlInput">أو رابط صورة مباشر من الإنترنت</label>
     <input id="bgUrlInput" type="url" inputmode="url" placeholder="https://images.unsplash.com/...">
-
     <label for="bgFileInput">أو اختيار صورة من الكمبيوتر</label>
     <input id="bgFileInput" type="file" accept="image/*" onchange="handleBgFileSelect(event)">
     <img id="bgPreview" class="image-preview" alt="معاينة الخلفية">
-
     <label for="bgScrimRange">شفافية طبقة التباين فوق الخلفية: <span id="bgScrimVal">55%</span></label>
     <input id="bgScrimRange" type="range" min="0" max="90" step="5" value="55" oninput="updateBgSlidersPreview()">
-
     <label for="bgOpacityRange">وضوح صورة الخلفية: <span id="bgOpacityVal">100%</span></label>
     <input id="bgOpacityRange" type="range" min="15" max="100" step="5" value="100" oninput="updateBgSlidersPreview()">
-
     <div class="modal-actions">
       <button type="button" class="primary" onclick="saveBgSettings()">حفظ الخلفية</button>
       <button type="button" class="danger" onclick="clearBgSettings()">إزالة الخلفية</button>
@@ -516,15 +506,15 @@ main{max-width:1500px;margin:auto;padding:20px}
   <div class="modal" style="width:min(380px,100%);text-align:center">
     <div style="font-size:44px;line-height:1;margin-bottom:10px" aria-hidden="true">⚠️</div>
     <h3 style="color:var(--red);margin-bottom:8px">تأكيد الحذف</h3>
-    <p id="confirmDeleteText" class="muted" style="font-size:14px;line-height:1.6;margin:0 0 16px">هل أنت متأكد من حذف القسم «انور»؟ سيتم نقله إلى سلة المحذوفات.</p>
+    <p id="confirmDeleteText" class="muted" style="font-size:14px;line-height:1.6;margin:0 0 16px">هل أنت متأكد من الحذف؟</p>
     <div class="modal-actions" style="justify-content:center">
-      <button type="button" id="confirmDeleteBtn" class="danger" style="font-weight:700" onclick="executeConfirmedDelete()">نعم، حذف القسم</button>
+      <button type="button" id="confirmDeleteBtn" class="danger" style="font-weight:700" onclick="executeConfirmedDelete()">نعم، حذف</button>
       <button type="button" onclick="closeModal('confirmDeleteModal');pendingDeleteContext=null;">إلغاء</button>
     </div>
   </div>
 </div>
 
-<div id="toastMsg" class="toast-msg" role="status">تمت إضافة واجهة «خط»</div>
+<div id="toastMsg" class="toast-msg" role="status"></div>
 
 <!-- نافذة تعديل اسم الواجهة -->
 <div class="overlay" id="renamePageModal">
@@ -555,22 +545,29 @@ main{max-width:1500px;margin:auto;padding:20px}
 </div>
 
 <!-- بوابة الدخول -->
-<section id="authGate" class="auth-gate" aria-label="تسجيل الدخول" hidden="">
+<section id="authGate" class="auth-gate" aria-label="تسجيل الدخول" hidden>
   <div class="auth-card">
     <div class="brand" style="margin-bottom:12px"><span class="logo">شركة</span><span>تسجيل الدخول</span></div>
     <h2>دخول فريق العمل</h2>
     <div class="muted">أدخل البريد الإلكتروني وكلمة المرور لعرض الأقسام المخصصة لك.</div>
+
     <label for="authEmail">البريد الإلكتروني</label>
     <input id="authEmail" type="email" autocomplete="username" placeholder="name@example.com">
+
     <label for="authPassword">كلمة المرور</label>
-    <input id="authPassword" type="password" autocomplete="current-password" placeholder="••••••••">
+    <div class="password-row" id="authPasswordRow">
+      <input id="authPassword" type="password" autocomplete="current-password" placeholder="••••••••">
+      <button type="button" class="toggle-pass-btn" aria-label="إظهار كلمة المرور" aria-pressed="false" title="إظهار / إخفاء كلمة المرور" onclick="toggleAuthPassword(this)">👁</button>
+    </div>
+
     <div id="authError" class="auth-err" role="alert"></div>
-    <div class="modal-actions">
+    <div class="modal-actions" id="authSubmitWrap">
       <button type="button" id="authSubmitBtn" class="primary" style="width:100%" onclick="signInCloud()">دخول</button>
     </div>
+
     <button type="button" id="forgotPasswordLink" onclick="showForgotPassword()" style="display:block;width:100%;margin-top:10px;background:transparent;color:var(--blue);padding:7px">نسيت كلمة المرور؟</button>
 
-    <div id="forgotPasswordPanel" hidden="">
+    <div id="forgotPasswordPanel" hidden>
       <h2 style="margin-top:16px">استعادة كلمة المرور</h2>
       <div class="muted">أدخل بريدك الإلكتروني وسنرسل رابط إعادة الضبط.</div>
       <div id="resetRequestMessage" class="auth-err" role="status"></div>
@@ -580,7 +577,7 @@ main{max-width:1500px;margin:auto;padding:20px}
       </div>
     </div>
 
-    <div id="newPasswordPanel" hidden="">
+    <div id="newPasswordPanel" hidden>
       <h2 style="margin-top:16px">تعيين كلمة مرور جديدة</h2>
       <label for="newPassword">كلمة المرور الجديدة</label>
       <input id="newPassword" type="password" minlength="6" placeholder="6 أحرف على الأقل">
@@ -600,13 +597,49 @@ const SUPABASE_URL = 'https://ltcmlvgzwulfjadzxzgx.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_UsGSxRNtXRs6-CqWoUquvw_jOhXAeYI';
 const CLOUD_STATE_ID = 'main_factory_state';
 const INITIAL_SECTIONS = ['أوامر التشغيل','التجهيز','معلق تفصيل','تفصيل','معلق فندي','فندي','تجميع','عامل 1','عامل 2','عامل 3','عامل 4','عامل 5','الكنترول','التسليم'];
-const INITIAL_COLORS = ['أسود','بني','أبيض','كحلي','جملي','أحمر','رمادي','بيج'];
-const COLOR_SWATCHES = {'أسود':'#1f242d','بني':'#6f4528','أبيض':'#f8fafc','كحلي':'#1d3557','جملي':'#c28e5c','أحمر':'#c92a2a','رمادي':'#868e96','بيج':'#dfd3c3'};
+const INITIAL_COLORS = ['أسود','بني','نبيتي','بيج','فاميه','أبيض','كافيه','هفان'];
+const COLOR_SWATCHES = {'أسود': '#1f242d','بني': '#6f4528','نبيتي': '#800020','بيج': '#dfd3c3','فاميه': '#6b6258','أبيض': '#f8fafc','كافيه': '#4b3621','هفان': '#c28e5c'};
 const TASK_STATUS_META = {new:{label:'جديد',cls:'st-new'},in_progress:{label:'قيد التنفيذ',cls:'st-in_progress'},paused:{label:'متوقف',cls:'st-paused'},done:{label:'مكتمل',cls:'st-done'}};
-const ROLE_LABELS = {admin:'مدير',worker:'موظف'};
+const ROLE_LABELS = {admin:'مدير',supervisor:'مشرف',staff:'موظف'};
+
+const ROLE_PERMISSIONS = {
+  admin: {
+    canAccessDevTools: true,
+    canViewAllPages: true,
+    canCreateCard: true,
+    canEditCard: true,
+    canDeleteDirect: true,
+    canRequestDelete: false,
+    canApproveDelete: true,
+    canMoveAnyDept: true,
+    canMoveNextDeptOnly: false
+  },
+  supervisor: {
+    canAccessDevTools: false,
+    canViewAllPages: true,
+    canCreateCard: true,
+    canEditCard: true,
+    canDeleteDirect: false,
+    canRequestDelete: true,
+    canApproveDelete: false,
+    canMoveAnyDept: true,
+    canMoveNextDeptOnly: false
+  },
+  staff: {
+    canAccessDevTools: false,
+    canViewAllPages: false,
+    canCreateCard: false,
+    canEditCard: false,
+    canDeleteDirect: false,
+    canRequestDelete: false,
+    canApproveDelete: false,
+    canMoveAnyDept: false,
+    canMoveNextDeptOnly: true
+  }
+};
 
 let supabaseClient=null, currentProfile=null, cloudSyncTimer=null, isApplyingCloudState=false, cloudChannel=null;
-let sections=[], tasks=[], customers=[], orders=[], stock=[], customPages=[], pageTitles={production:'التشغيل',customers:'طلبات العملاء',stock:'المخزن'}, colors=[], driveLinks={}, trash=[], notifications=[], lastExportedAt='';
+let sections=[], tasks=[], customers=[], orders=[], stock=[], customPages=[], pageTitles={production:'التشغيل',customers:'طلبات العملاء',stock:'المخزن'}, colors=[], driveLinks={}, trash=[], deleteRequests=[], notifications=[], lastExportedAt='';
 let pageBg={url:'',scrim:0.55,opacity:1};let bgDraft={url:'',scrim:0.55,opacity:1};
 const NATURE_BG_PRESETS=[
   {label:'جبال وضباب',url:'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80'},
@@ -622,7 +655,13 @@ let formState={kind:'task',editId:null,targetSecId:null,pageId:null,customerId:n
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normName=v=>String(v??'').trim().replace(/\s+/g,' ').toLowerCase();
-const normalizeRole=r=>String(r||'').trim().toLowerCase()==='admin'?'admin':'worker';
+const normalizeRole=r=>{
+  const v=String(r||'').trim().toLowerCase();
+  if(v==='admin')return'admin';
+  if(v==='supervisor'||v==='manager')return'supervisor';
+  return'staff';
+};
+const getPerms=()=>ROLE_PERMISSIONS[currentProfile?normalizeRole(currentProfile.role):'admin']||ROLE_PERMISSIONS.staff;
 const normalizeStatus=t=>TASK_STATUS_META[t?.status]?t.status:(t?.done?'done':'in_progress');
 const defaultSizes=()=>({37:0,38:0,39:0,40:0,41:0});
 const totalOf=s=>Object.values(s||{}).reduce((a,v)=>a+Math.max(0,Math.floor(Number(v)||0)),0);
@@ -633,7 +672,7 @@ const readStorage=(k,fb)=>{try{const r=localStorage.getItem(k);return r?(JSON.pa
 const writeStorage=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch{showToast('تعذر الحفظ المحلي');}};
 const showModal=id=>$(id)?.classList.add('show');
 const closeModal=id=>$(id)?.classList.remove('show');
-const showToast=msg=>{const e=$('toastMsg');if(!e)return;e.textContent=String(msg||'');e.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('show'),2500);};
+const showToast=msg=>{const e=$('toastMsg');if(!e)return;e.textContent=String(msg||'');e.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.classList.remove('show'),2600);};
 const sanitizeDriveUrl=u=>{const r=String(u??'').trim();if(!r)return'';try{const p=new URL(r);return/^(https?:)$/.test(p.protocol)?p.href:'';}catch{return'';}};
 const getDriveLink=(item,fb='')=>sanitizeDriveUrl(fb||(typeof item==='object'?item?.driveUrl:''))||sanitizeDriveUrl(driveLinks[normName(typeof item==='string'?item:item?.title)]||'');
 const syncDriveLink=(title,url)=>{const k=normName(title),c=sanitizeDriveUrl(url);if(k&&c){driveLinks[k]=c;writeStorage('tf_drive_links',driveLinks);}};
@@ -642,10 +681,46 @@ const formatStageAge=t=>{const ref=(t.history||[]).find(h=>h.movedAt||h.at)?.mov
 const commandSectionId=()=>sections.find(s=>s.name.trim()==='أوامر التشغيل')?.id||sections[0]?.id||null;
 const actorName=()=>currentProfile?(ROLE_LABELS[normalizeRole(currentProfile.role)]||'موظف'):'النظام';
 
+function toggleAuthPassword(btn){
+  const input=$('authPassword');if(!input)return;
+  const isHidden=input.type==='password';
+  input.type=isHidden?'text':'password';
+  btn.textContent=isHidden?'🙈':'👁';
+  btn.setAttribute('aria-pressed',String(isHidden));
+  btn.setAttribute('aria-label',isHidden?'إخفاء كلمة المرور':'إظهار كلمة المرور');
+}
+
+function getNextSectionId(fromSecId){
+  const idx=sections.findIndex(s=>s.id===fromSecId);
+  if(idx===-1||idx>=sections.length-1)return null;
+  return sections[idx+1].id;
+}
+function canStaffMoveTask(task,destSecId){
+  if(!currentProfile)return true;
+  const role=normalizeRole(currentProfile.role);
+  if(role==='admin'||role==='supervisor')return true;
+  const assigned=Array.isArray(currentProfile.assigned_sections)?currentProfile.assigned_sections:[];
+  const isOwnerDept=!assigned.length||assigned.includes(task.section)||assigned.includes(sections.find(s=>s.id===task.section)?.name);
+  const expectedNext=getNextSectionId(task.section);
+  return isOwnerDept&&Boolean(expectedNext)&&destSecId===expectedNext;
+}
+
+function applyRolePermissionsUI(){
+  const perms=getPerms();
+  const role=currentProfile?normalizeRole(currentProfile.role):'admin';
+  document.querySelectorAll('[data-perm="devtools"]').forEach(el=>{el.hidden=!perms.canAccessDevTools;});
+  if(role==='staff'){
+    const cur=getCurrentActivePage();
+    if(cur!=='production')showPage('production');
+  }
+  syncPageSelect();
+  syncPageMenuState();
+}
+
 function toggleTopMenu(e){e?.stopPropagation();$('topMenu').classList.toggle('open');}
 function closeTopMenu(){$('topMenu')?.classList.remove('open');}
 function openActivityLog(){closeTopMenu();renderNotifications();showModal('activityLogModal');}
-function openTrashModal(){closeTopMenu();renderTrash();showModal('trashModal');}
+function openTrashModal(){closeTopMenu();renderDeleteRequests();renderTrash();showModal('trashModal');}
 const toLocalDateKey=iso=>{const d=iso?new Date(iso):new Date();if(isNaN(d))return'';const y=d.getFullYear(),m=String(d.getMonth()+1).padStart(2,'0'),day=String(d.getDate()).padStart(2,'0');return`${y}-${m}-${day}`;};
 function openReportsModal(){closeTopMenu();if(!$('reportDateInput').value)$('reportDateInput').value=toLocalDateKey();renderReports();showModal('reportsModal');}
 function setReportDateToday(){$('reportDateInput').value=toLocalDateKey();renderReports();}
@@ -654,10 +729,7 @@ const isExcludedReportSection=name=>EXCLUDED_REPORT_SECTIONS.has(String(name||''
 function renderReports(){
   const target=$('reportDateInput')?.value||toLocalDateKey();
   const bySection=new Map();
-  sections.forEach(s=>{
-    const n=s.name.trim();
-    if(!isExcludedReportSection(n))bySection.set(n,[]);
-  });
+  sections.forEach(s=>{const n=s.name.trim();if(!isExcludedReportSection(n))bySection.set(n,[]);});
   tasks.forEach(t=>{
     const pairs=totalOf(t.sizes);
     (t.history||[]).forEach(h=>{
@@ -676,9 +748,7 @@ function renderReports(){
   bySection.forEach((items,secName)=>{
     const secPairs=items.reduce((a,x)=>a+x.pairs,0);
     if(items.length>0){activeSecs++;totalCards+=items.length;totalPairs+=secPairs;}
-    const listHtml=items.length
-      ?`<ul class="report-list">${items.map(it=>`<li><strong>${esc(it.title)}</strong>${it.customerName?` (${esc(it.customerName)})`:''}<small>تم التسليم إلى: <b>${esc(it.toSection)}</b> · ${it.pairs} زوج${it.time?` · ${esc(it.time)}`:''}</small></li>`).join('')}</ul>`
-      :'<div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div>';
+    const listHtml=items.length?`<ul class="report-list">${items.map(it=>`<li><strong>${esc(it.title)}</strong>${it.customerName?` (${esc(it.customerName)})`:''}<small>تم التسليم إلى: <b>${esc(it.toSection)}</b> · ${it.pairs} زوج${it.time?` · ${esc(it.time)}`:''}</small></li>`).join('')}</ul>`:'<div class="empty" style="padding:10px 4px">لا يوجد إنجاز مسجل</div>';
     html.push(`<article class="report-card"><div class="report-card-head"><strong>${esc(secName)}</strong><span class="count">${items.length} كرت</span></div><div class="report-card-stats"><span class="meta-chip">الأزواج: <b>${secPairs}</b></span></div>${listHtml}</article>`);
   });
   const tickerData=[];
@@ -703,7 +773,6 @@ function renderReports(){
   $('reportsList').innerHTML=html.length?html.join(''):'<div class="empty">لا توجد أقسام</div>';
 }
 
-
 const sanitizeBgUrl=u=>{const r=String(u??'').trim();if(!r)return'';if(/^data:image\/(png|jpe?g|webp|gif);base64,/i.test(r))return r;try{const p=new URL(r);return/^(https?:)$/.test(p.protocol)?p.href:'';}catch{return'';}};
 function applyPageBg(cfg=pageBg){
   const safe=sanitizeBgUrl(cfg?.url||'');
@@ -722,40 +791,30 @@ function renderBgPresets(){
   const cur=sanitizeBgUrl($('bgUrlInput')?.value||bgDraft.url||'');
   grid.innerHTML=NATURE_BG_PRESETS.map(p=>`<button type="button" class="bg-preset-btn${cur===p.url?' active':''}" onclick="selectBgPreset('${esc(p.url)}')"><img src="${esc(p.url)}" alt="${esc(p.label)}" loading="lazy"><span>${esc(p.label)}</span></button>`).join('');
 }
-function selectBgPreset(url){
-  bgDraft.url=url;$('bgUrlInput').value=url;$('bgPreview').src=url;$('bgPreview').style.display='block';renderBgPresets();
-}
-function handleBgFileSelect(e){
-  const f=e.target.files?.[0];if(!f)return;
-  const r=new FileReader();r.onload=()=>{if(typeof r.result!=='string')return;bgDraft.url=r.result;$('bgUrlInput').value='';$('bgPreview').src=r.result;$('bgPreview').style.display='block';renderBgPresets();};r.readAsDataURL(f);
-}
-function updateBgSlidersPreview(){
-  const s=Number($('bgScrimRange').value||55),o=Number($('bgOpacityRange').value||100);
-  $('bgScrimVal').textContent=s+'%';$('bgOpacityVal').textContent=o+'%';
-  bgDraft.scrim=s/100;bgDraft.opacity=o/100;
-}
+function selectBgPreset(url){bgDraft.url=url;$('bgUrlInput').value=url;$('bgPreview').src=url;$('bgPreview').style.display='block';renderBgPresets();}
+function handleBgFileSelect(e){const f=e.target.files?.[0];if(!f)return;const r=new FileReader();r.onload=()=>{if(typeof r.result!=='string')return;bgDraft.url=r.result;$('bgUrlInput').value='';$('bgPreview').src=r.result;$('bgPreview').style.display='block';renderBgPresets();};r.readAsDataURL(f);}
+function updateBgSlidersPreview(){const s=Number($('bgScrimRange').value||55),o=Number($('bgOpacityRange').value||100);$('bgScrimVal').textContent=s+'%';$('bgOpacityVal').textContent=o+'%';bgDraft.scrim=s/100;bgDraft.opacity=o/100;}
 function openBgModal(){
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
   closeTopMenu();
   bgDraft={url:pageBg.url||'',scrim:Number(pageBg.scrim??0.55),opacity:Number(pageBg.opacity??1)};
   const isData=/^data:image\//i.test(bgDraft.url);
-  $('bgUrlInput').value=isData?'':bgDraft.url;
-  $('bgFileInput').value='';
-  $('bgScrimRange').value=String(Math.round(bgDraft.scrim*100));
-  $('bgOpacityRange').value=String(Math.round(bgDraft.opacity*100));
-  updateBgSlidersPreview();
-  const prev=$('bgPreview');
+  $('bgUrlInput').value=isData?'':bgDraft.url;$('bgFileInput').value='';
+  $('bgScrimRange').value=String(Math.round(bgDraft.scrim*100));$('bgOpacityRange').value=String(Math.round(bgDraft.opacity*100));
+  updateBgSlidersPreview();const prev=$('bgPreview');
   if(bgDraft.url){prev.src=bgDraft.url;prev.style.display='block';}else{prev.src='';prev.style.display='none';}
   renderBgPresets();showModal('bgModal');
 }
 function saveBgSettings(){
-  const typed=sanitizeBgUrl($('bgUrlInput').value);
-  const chosen=typed||sanitizeBgUrl(bgDraft.url);
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
+  const typed=sanitizeBgUrl($('bgUrlInput').value),chosen=typed||sanitizeBgUrl(bgDraft.url);
   if($('bgUrlInput').value.trim()&&!typed)return showToast('أدخل رابط صورة صحيحاً يبدأ بـ https://');
   pageBg={url:chosen,scrim:Number($('bgScrimRange').value||55)/100,opacity:Number($('bgOpacityRange').value||100)/100};
   writeStorage('tf_page_bg',pageBg);applyPageBg(pageBg);scheduleCloudSave();
   closeModal('bgModal');logActivity(chosen?'تم تحديث خلفية الصفحة':'تمت إزالة خلفية الصفحة');
 }
 function clearBgSettings(){
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
   pageBg={url:'',scrim:0.55,opacity:1};bgDraft={url:'',scrim:0.55,opacity:1};
   writeStorage('tf_page_bg',pageBg);applyPageBg(pageBg);scheduleCloudSave();
   $('bgUrlInput').value='';$('bgFileInput').value='';$('bgPreview').style.display='none';renderBgPresets();
@@ -773,9 +832,10 @@ function persist(type){
   if(type==='cust'){writeStorage('tf_customers',customers);writeStorage('tf_customer_orders',orders);renderCustomers();}
   if(type==='stock'){writeStorage('tf_stock',stock);renderStock();}
   if(type==='colors'){writeStorage('tf_colors',colors);}
-  if(type==='trash'){writeStorage('tf_trash',trash);renderTrash();}
+  if(type==='trash'){writeStorage('tf_trash',trash);writeStorage('tf_delete_requests',deleteRequests);renderTrash();renderDeleteRequests();}
   if(type==='notif'){writeStorage('tf_notifications',notifications);renderNotifications();}
   showPage(curPage);
+  applyRolePermissionsUI();
   scheduleCloudSave();
 }
 
@@ -785,14 +845,15 @@ function logActivity(msg){
   if(notifications.length>80)notifications=notifications.slice(0,80);
   persist('notif');showToast(text);
 }
-function clearNotifications(){notifications=[];persist('notif');}
+function clearNotifications(){if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');notifications=[];persist('notif');}
 function renderNotifications(){
   $('activityLogCount').textContent=String(notifications.length);
   $('notifList').innerHTML=notifications.length?notifications.map(i=>`<li class="notif-item"><span>${esc(i.text)}</span><span class="notif-time">${esc(i.time)}</span></li>`).join(''):'<li class="empty">لا توجد حركات مسجلة</li>';
 }
 
-function renderMetaChips(cust='',col='',createdAt=''){
+function renderMetaChips(cust='',col='',createdAt='',pendingDel=false){
   const c=[];
+  if(pendingDel)c.push('<span class="meta-chip pending-chip">بانتظار موافقة المدير للحذف</span>');
   if(cust)c.push(`<span class="meta-chip">العميل: ${esc(cust)}</span>`);
   if(col)c.push(`<span class="meta-chip"><span class="color-dot" style="background:${COLOR_SWATCHES[col.trim()]||'#315efb'}"></span>${esc(col)}</span>`);
   const d=formatShortDate(createdAt);if(d)c.push(`<span class="meta-chip">إنشاء: ${esc(d)}</span>`);
@@ -800,15 +861,19 @@ function renderMetaChips(cust='',col='',createdAt=''){
 }
 function renderDriveBtn(kind,id,title,url){
   const safe=getDriveLink(title,url);
-  return safe?`<a class="drive-btn" href="${esc(safe)}" target="_blank" rel="noopener noreferrer">رسمة الليزر (Drive)</a><button type="button" class="drive-btn empty-drive" onclick="openDriveModal('${kind}','${id}')">✎</button>`:`<button type="button" class="drive-btn empty-drive" onclick="openDriveModal('${kind}','${id}')">＋ رسمة الليزر (Drive)</button>`;
+  const canEdit=getPerms().canEditCard;
+  const editBtn=canEdit?`<button type="button" class="drive-btn empty-drive" onclick="openDriveModal('${kind}','${id}')">✎</button>`:'';
+  const addBtn=canEdit?`<button type="button" class="drive-btn empty-drive" onclick="openDriveModal('${kind}','${id}')">＋ رسمة الليزر (Drive)</button>`:'';
+  return safe?`<a class="drive-btn" href="${esc(safe)}" target="_blank" rel="noopener noreferrer">رسمة الليزر (Drive)</a>${editBtn}`:addBtn;
 }
 
 function openDriveModal(kind,id){
+  if(!getPerms().canEditCard)return showToast('غير مصرح لك بتعديل الروابط');
   const map={task:tasks,order:orders,stock};const item=map[kind]?.find(x=>x.id===id);if(!item)return;
   driveEditContext={kind,id};$('driveTargetLabel').textContent=`الموديل / الكارت: ${item.title}`;$('driveModalInput').value=getDriveLink(item);showModal('driveModal');
 }
 function saveDriveModal(){
-  if(!driveEditContext)return;
+  if(!driveEditContext||!getPerms().canEditCard)return;
   const raw=$('driveModalInput').value.trim(),clean=sanitizeDriveUrl(raw);
   if(raw&&!clean)return showToast('أدخل رابطاً صحيحاً يبدأ بـ https://');
   const {kind,id}=driveEditContext,map={task:[tasks,'prod'],order:[orders,'cust'],stock:[stock,'stock']},[arr,pKey]=map[kind];
@@ -823,16 +888,19 @@ function populateSelect(id,list,emptyLabel,val=''){
   el.value=val||'';
 }
 function quickAddCustomer(){
+  if(!getPerms().canCreateCard)return showToast('غير مصرح لك');
   const n=$('itemNewCustomer').value.trim();if(!n)return showToast('اكتب اسم العميل');
   if(!customers.some(c=>c.name===n)){customers.push({id:'c'+Date.now(),name:n});persist('cust');}
   populateSelect('itemCustomer',customers.map(c=>c.name),'بدون عميل',n);$('itemNewCustomer').value='';showToast('تمت إضافة العميل');
 }
 function quickAddColor(){
+  if(!getPerms().canCreateCard)return showToast('غير مصرح لك');
   const n=$('itemNewColor').value.trim();if(!n)return showToast('اكتب اسم اللون');
   if(!colors.includes(n)){colors.push(n);persist('colors');}
   populateSelect('itemColor',colors,'بدون لون',n);$('itemNewColor').value='';logActivity(`تمت إضافة اللون «${n}»`);
 }
 function deleteSelectedColor(){
+  if(!getPerms().canDeleteDirect)return showToast('متاح للمدير فقط');
   const n=$('itemColor').value.trim();if(!n)return showToast('اختر لوناً لحذفه');
   colors=colors.filter(c=>c!==n);persist('colors');populateSelect('itemColor',colors,'بدون لون','');logActivity(`تم حذف اللون «${n}»`);
 }
@@ -878,6 +946,9 @@ function refreshDuplicateBanner(){
 }
 
 function openForm(kind,editId=null,extra={}){
+  const perms=getPerms();
+  if(editId&&!perms.canEditCard)return showToast('غير مصرح لك بتعديل الكروت');
+  if(!editId&&!perms.canCreateCard)return showToast('غير مصرح لك بإنشاء كروت');
   const cPage=kind==='custom_task'?getCustomPage(extra.pageId):null;
   const list=kind==='custom_task'?(cPage?.tasks||[]):(kind==='task'?tasks:kind==='order'?orders:stock);
   const item=editId?list.find(x=>x.id===editId):null;
@@ -906,7 +977,6 @@ function saveItemForm(){
   if(rawDrive&&!driveUrl)return showToast('أدخل رابط Google Drive صحيح');
   const base={title,color:$('itemColor').value.trim(),driveUrl,sizes:{...formState.sizes},image:formState.image};
   syncDriveLink(title,driveUrl);
-
   if(formState.kind==='stock'){
     if(formState.editId){const s=stock.find(x=>x.id===formState.editId);if(s)Object.assign(s,base);}
     else stock.push({id:'m'+Date.now(),...base});
@@ -982,24 +1052,53 @@ function showTaskHistory(id){
 
 function getVisibleSections(){
   if(!currentProfile)return sections;
-  if(normalizeRole(currentProfile.role)==='admin')return sections;
+  const role=normalizeRole(currentProfile.role);
+  if(role==='admin'||role==='supervisor')return sections;
   const a=Array.isArray(currentProfile.assigned_sections)?currentProfile.assigned_sections:[];
-  return a.length?sections.filter(s=>a.includes(s.id)||a.includes(s.name)):[];
+  return a.length?sections.filter(s=>a.includes(s.id)||a.includes(s.name)):sections;
+}
+function hasPendingDelete(kind,id){
+  return deleteRequests.some(r=>r.status==='pending'&&r.kind===kind&&r.itemId===id);
+}
+function renderTaskMenuItems(kind,id,pageId=''){
+  const perms=getPerms();
+  const items=[];
+  if(perms.canEditCard){
+    const editCall=kind==='custom_task'?`openForm('custom_task','${id}',{pageId:'${pageId}'})`:`openForm('${kind}','${id}')`;
+    items.push(`<button type="button" onclick="${editCall};openSectionMenuId=null;">تعديل الكرت</button>`);
+  }
+  if(perms.canDeleteDirect){
+    const delCall=kind==='custom_task'?`deleteCustomTask('${pageId}','${id}')`:`requestDeleteItem('${kind}','${id}')`;
+    items.push(`<button type="button" class="danger" onclick="${delCall};openSectionMenuId=null;">حذف الكرت</button>`);
+  }else if(perms.canRequestDelete&&kind!=='custom_task'){
+    const pending=hasPendingDelete(kind,id);
+    items.push(`<button type="button" class="danger" onclick="requestDeleteApproval('${kind}','${id}');openSectionMenuId=null;">${pending?'طلب الحذف قيد المراجعة':'طلب حذف (بموافقة المدير)'}</button>`);
+  }
+  if(!items.length)items.push(`<button type="button" onclick="showTaskHistory('${id}');openSectionMenuId=null;">سجل الحركة</button>`);
+  return items.join('');
 }
 function renderProduction(){
   const board=$('board'),lane=document.createElement('div');lane.className='lane';
   const vis=getVisibleSections();
+  const perms=getPerms();
   vis.forEach(sec=>{
     const list=tasks.filter(t=>t.section===sec.id),col=document.createElement('section');
     col.className='column'+(sec.collapsed?' collapsed':'');col.dataset.sectionId=sec.id;
-    col.innerHTML=`<div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="${esc(sec.name)}">${esc(sec.name)}</span><span class="count">${list.length}</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('${sec.id}')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('${sec.id}',event)">⋮</button><div class="col-menu${openSectionMenuId===sec.id?' open':''}" data-menu-for="${sec.id}"><button type="button" onclick="editSection('${sec.id}');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('task',null,{secId:'${sec.id}'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('${sec.id}','production');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards">${list.length?'':'<div class="empty">لا توجد كروت</div>'}</div>`;
+    const secMenu=[];
+    if(perms.canEditCard)secMenu.push(`<button type="button" onclick="editSection('${sec.id}');openSectionMenuId=null;">تسمية القسم</button>`);
+    if(perms.canCreateCard)secMenu.push(`<button type="button" onclick="openForm('task',null,{secId:'${sec.id}'});openSectionMenuId=null;">إضافة كرت</button>`);
+    if(perms.canDeleteDirect)secMenu.push(`<button type="button" class="danger" onclick="requestDeleteSection('${sec.id}','production');openSectionMenuId=null;">حذف القسم</button>`);
+    const secMenuBtn=secMenu.length?`<div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('${sec.id}',event)">⋮</button><div class="col-menu${openSectionMenuId===sec.id?' open':''}" data-menu-for="${sec.id}">${secMenu.join('')}</div></div>`:'';
+    col.innerHTML=`<div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="${esc(sec.name)}">${esc(sec.name)}</span><span class="count">${list.length}</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleSectionFold('${sec.id}')">&lt;&gt;</button>${secMenuBtn}</div></div><div class="cards">${list.length?'':'<div class="empty">لا توجد كروت</div>'}</div>`;
     const cards=col.querySelector('.cards');
     list.forEach(t=>{
-      const st=normalizeStatus(t),meta=TASK_STATUS_META[st],age=formatStageAge(t),c=document.createElement('article');
-      c.className='task';c.dataset.taskId=t.id;
+      const pendingDel=hasPendingDelete('task',t.id),c=document.createElement('article');
+      c.className='task'+(pendingDel?' pending-delete':'');c.dataset.taskId=t.id;
       const tTotal=totalOf(t.sizes);
-      const tMeta=renderMetaChips('',t.color,t.createdAt);
-      c.innerHTML=`<div class="task-drag-row"><span class="task-drag-handle">⠿</span><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('task_${t.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='task_'+t.id?' open':''}" data-menu-for="task_${t.id}"><button type="button" onclick="openForm('task','${t.id}');openSectionMenuId=null;">تعديل الكرت</button><button type="button" class="danger" onclick="requestDeleteItem('task','${t.id}');openSectionMenuId=null;">حذف الكرت</button></div></div></div>${t.image?`<img class="card-image" src="${esc(t.image)}" style="margin-top:0">`:''}<strong>${esc(t.title)}</strong>${(t.customerName||tTotal)?`<div class="order-top-row"><span class="order-cust-label">${t.customerName?`العميل: ${esc(t.customerName)}`:'بدون عميل'}</span><span class="order-total-badge">الإجمالي: ${tTotal}</span></div>`:''}${tMeta}${renderSizeBoxes(t.sizes)}${t.notes?`<p style="margin-top:8px">${esc(t.notes)}</p>`:''}<div class="task-actions" style="margin-top:8px">${renderDriveBtn('task',t.id,t.title,t.driveUrl)}</div>${age?`<div class="task-foot"><span class="age-tag">${esc(age)}</span></div>`:''}`;
+      const tMeta=renderMetaChips('',t.color,t.createdAt,pendingDel);
+      const age=formatStageAge(t);
+      const tMenuHtml=renderTaskMenuItems('task',t.id);
+      c.innerHTML=`<div class="task-drag-row"><span class="task-drag-handle">⠿</span><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('task_${t.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='task_'+t.id?' open':''}" data-menu-for="task_${t.id}">${tMenuHtml}</div></div></div>${t.image?`<img class="card-image" src="${esc(t.image)}" style="margin-top:0">`:''}<strong>${esc(t.title)}</strong>${(t.customerName||tTotal)?`<div class="order-top-row"><span class="order-cust-label">${t.customerName?`العميل: ${esc(t.customerName)}`:'بدون عميل'}</span><span class="order-total-badge">الإجمالي: ${tTotal}</span></div>`:''}${tMeta}${renderSizeBoxes(t.sizes)}${t.notes?`<p style="margin-top:8px">${esc(t.notes)}</p>`:''}<div class="task-actions" style="margin-top:8px">${renderDriveBtn('task',t.id,t.title,t.driveUrl)}</div>${age?`<div class="task-foot"><span class="age-tag">${esc(age)}</span></div>`:''}`;
       cards.appendChild(c);
     });
     lane.appendChild(col);
@@ -1009,15 +1108,22 @@ function renderProduction(){
 }
 function renderCustomers(){
   const board=$('customersBoard'),lane=document.createElement('div');lane.className='lane';
+  const perms=getPerms();
   customers.forEach(cust=>{
     const list=orders.filter(o=>o.customerId===cust.id),col=document.createElement('section');
     col.className='column customer-column';
-    col.innerHTML=`<div class="col-head"><div class="col-head-main"><span class="col-title">${esc(cust.name)}</span><span class="count">${list.length}</span></div><div class="col-head-actions"><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('cust_${cust.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='cust_'+cust.id?' open':''}" data-menu-for="cust_${cust.id}"><button type="button" onclick="editSection('${cust.id}','customers');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('order',null,{customerId:'${cust.id}'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteSection('${cust.id}','customers');openSectionMenuId=null;">حذف القسم</button></div></div></div></div><div class="cards">${list.length?'':'<div class="empty">لا توجد طلبات</div>'}</div><button type="button" class="add-task" onclick="openForm('order',null,{customerId:'${cust.id}'})">＋ إضافة طلب تشغيل</button>`;
+    const cMenu=[];
+    if(perms.canEditCard)cMenu.push(`<button type="button" onclick="editSection('${cust.id}','customers');openSectionMenuId=null;">تسمية القسم</button>`);
+    if(perms.canCreateCard)cMenu.push(`<button type="button" onclick="openForm('order',null,{customerId:'${cust.id}'});openSectionMenuId=null;">إضافة كرت</button>`);
+    if(perms.canDeleteDirect)cMenu.push(`<button type="button" class="danger" onclick="requestDeleteSection('${cust.id}','customers');openSectionMenuId=null;">حذف القسم</button>`);
+    const cMenuBtn=cMenu.length?`<div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('cust_${cust.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='cust_'+cust.id?' open':''}" data-menu-for="cust_${cust.id}">${cMenu.join('')}</div></div>`:'';
+    col.innerHTML=`<div class="col-head"><div class="col-head-main"><span class="col-title">${esc(cust.name)}</span><span class="count">${list.length}</span></div><div class="col-head-actions">${cMenuBtn}</div></div><div class="cards">${list.length?'':'<div class="empty">لا توجد طلبات</div>'}</div>${perms.canCreateCard?`<button type="button" class="add-task" onclick="openForm('order',null,{customerId:'${cust.id}'})">＋ إضافة طلب تشغيل</button>`:''}`;
     const cards=col.querySelector('.cards');
     list.forEach(o=>{
-      const c=document.createElement('article');c.className='task';
+      const pendingDel=hasPendingDelete('order',o.id),c=document.createElement('article');c.className='task'+(pendingDel?' pending-delete':'');
       const ordTotal=totalOf(o.sizes);
-      c.innerHTML=`<div class="task-drag-row"><strong>${esc(o.title)}</strong><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('ord_${o.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='ord_'+o.id?' open':''}" data-menu-for="ord_${o.id}"><button type="button" onclick="openForm('order','${o.id}');openSectionMenuId=null;">تعديل الكرت</button><button type="button" class="danger" onclick="requestDeleteItem('order','${o.id}');openSectionMenuId=null;">حذف الكرت</button></div></div></div>${o.image?`<img class="card-image" src="${esc(o.image)}" style="margin-top:0">`:''}<div class="order-top-row"><span class="order-cust-label">العميل: ${esc(cust.name)}</span><span class="order-total-badge">الإجمالي: ${ordTotal}</span></div>${o.color?renderMetaChips('',o.color):''}${renderSizeBoxes(o.sizes)}${o.notes?`<p style="margin-top:8px">${esc(o.notes)}</p>`:''}<div class="task-actions" style="margin-top:8px">${renderDriveBtn('order',o.id,o.title,o.driveUrl)}</div>`;
+      const oMenuHtml=renderTaskMenuItems('order',o.id);
+      c.innerHTML=`<div class="task-drag-row"><strong>${esc(o.title)}</strong><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('ord_${o.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='ord_'+o.id?' open':''}" data-menu-for="ord_${o.id}">${oMenuHtml}</div></div></div>${o.image?`<img class="card-image" src="${esc(o.image)}" style="margin-top:0">`:''}<div class="order-top-row"><span class="order-cust-label">العميل: ${esc(cust.name)}</span><span class="order-total-badge">الإجمالي: ${ordTotal}</span></div>${renderMetaChips('',o.color,'',pendingDel)}${renderSizeBoxes(o.sizes)}${o.notes?`<p style="margin-top:8px">${esc(o.notes)}</p>`:''}<div class="task-actions" style="margin-top:8px">${renderDriveBtn('order',o.id,o.title,o.driveUrl)}</div>`;
       cards.appendChild(c);
     });
     lane.appendChild(col);
@@ -1026,10 +1132,12 @@ function renderCustomers(){
 }
 function renderStock(){
   const board=$('stockBoard'),lane=document.createElement('div');lane.className='lane';
+  const perms=getPerms();
   stock.forEach(it=>{
-    const col=document.createElement('section');col.className='column';
+    const pendingDel=hasPendingDelete('stock',it.id),col=document.createElement('section');col.className='column'+(pendingDel?' pending-delete':'');
     const sTotal=totalOf(it.sizes);
-    col.innerHTML=`<div class="col-head"><span class="col-title">${esc(it.title)}</span><div class="col-head-actions"><span class="count">المخزن</span><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('stock_${it.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='stock_'+it.id?' open':''}" data-menu-for="stock_${it.id}"><button type="button" onclick="openForm('stock','${it.id}');openSectionMenuId=null;">تعديل الكرت</button><button type="button" class="danger" onclick="requestDeleteItem('stock','${it.id}');openSectionMenuId=null;">حذف الكرت</button></div></div></div></div>${it.image?`<img class="card-image" src="${esc(it.image)}" style="margin-top:0">`:''}<div class="order-top-row"><span class="order-cust-label">المخزن</span><span class="order-total-badge">الإجمالي: ${sTotal}</span></div>${renderMetaChips('',it.color)}${renderSizeBoxes(it.sizes)}<div class="task-actions" style="margin-top:8px">${renderDriveBtn('stock',it.id,it.title,it.driveUrl)}</div>`;
+    const sMenuHtml=renderTaskMenuItems('stock',it.id);
+    col.innerHTML=`<div class="col-head"><span class="col-title">${esc(it.title)}</span><div class="col-head-actions"><span class="count">المخزن</span><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('stock_${it.id}',event)">⋮</button><div class="col-menu${openSectionMenuId==='stock_'+it.id?' open':''}" data-menu-for="stock_${it.id}">${sMenuHtml}</div></div></div></div>${it.image?`<img class="card-image" src="${esc(it.image)}" style="margin-top:0">`:''}<div class="order-top-row"><span class="order-cust-label">المخزن</span><span class="order-total-badge">الإجمالي: ${sTotal}</span></div>${renderMetaChips('',it.color,'',pendingDel)}${renderSizeBoxes(it.sizes)}<div class="task-actions" style="margin-top:8px">${renderDriveBtn('stock',it.id,it.title,it.driveUrl)}</div>`;
     lane.appendChild(col);
   });
   if(!stock.length)lane.innerHTML='<div class="empty">لا توجد موديلات مسجلة بالمخزن</div>';
@@ -1038,19 +1146,55 @@ function renderStock(){
 
 function toggleSectionFold(id){const s=sections.find(x=>x.id===id);if(s){openSectionMenuId=null;s.collapsed=!s.collapsed;persist('prod');}}
 function toggleSectionMenu(id,e){e?.stopPropagation();openSectionMenuId=openSectionMenuId===id?null:id;document.querySelectorAll('.col-menu').forEach(m=>m.classList.toggle('open',m.dataset.menuFor===openSectionMenuId));}
-function openSection(scope='production'){editingSectionId=null;sectionScope=scope==='customers'?'customers':'production';$('sectionModalTitle').textContent=sectionScope==='customers'?'إضافة قسم للعملاء':'إضافة قسم';$('sectionName').value='';showModal('sectionModal');}
-function editSection(id,scope='production'){const list=scope==='customers'?customers:sections;const s=list.find(x=>x.id===id);if(!s)return;openSectionMenuId=null;editingSectionId=id;sectionScope=scope==='customers'?'customers':'production';$('sectionModalTitle').textContent='تعديل اسم القسم';$('sectionName').value=s.name;showModal('sectionModal');}
+function openSection(scope='production'){if(!getPerms().canCreateCard)return showToast('غير مصرح لك');editingSectionId=null;sectionScope=scope==='customers'?'customers':'production';$('sectionModalTitle').textContent=sectionScope==='customers'?'إضافة قسم للعملاء':'إضافة قسم';$('sectionName').value='';showModal('sectionModal');}
+function editSection(id,scope='production'){if(!getPerms().canEditCard)return showToast('غير مصرح لك');const list=scope==='customers'?customers:sections;const s=list.find(x=>x.id===id);if(!s)return;openSectionMenuId=null;editingSectionId=id;sectionScope=scope==='customers'?'customers':'production';$('sectionModalTitle').textContent='تعديل اسم القسم';$('sectionName').value=s.name;showModal('sectionModal');}
 function saveSection(){const n=$('sectionName').value.trim();if(!n)return showToast('اكتب اسم القسم');if(typeof sectionScope==='string'&&sectionScope.startsWith('custom:')){const p=getCustomPage(sectionScope.slice(7));if(!p)return;const curPage=getCurrentActivePage();p.sections.push({id:p.id+'_s'+Date.now(),name:n,collapsed:false});writeStorage('tf_custom_pages',customPages);scheduleCloudSave();closeModal('sectionModal');renderCustomPages();showPage(curPage);logActivity(`تمت إضافة قسم «${n}» في «${p.name}»`);return;}if(sectionScope==='customers'){if(editingSectionId){const c=customers.find(x=>x.id===editingSectionId);if(c)c.name=n;}else customers.push({id:'c'+Date.now(),name:n});closeModal('sectionModal');persist('cust');logActivity(`تم حفظ قسم العملاء «${n}»`);return;}if(editingSectionId){const s=sections.find(x=>x.id===editingSectionId);if(s)s.name=n;}else sections.push({id:'s'+Date.now(),name:n,collapsed:false});closeModal('sectionModal');persist('prod');logActivity(`تم حفظ القسم «${n}»`);}
-function deleteSection(id,scope='production'){openSectionMenuId=null;if(scope==='customers'){if(orders.some(o=>o.customerId===id))return showToast('لا يمكن الحذف لوجود طلبات');const c=customers.find(x=>x.id===id);if(!c)return;customers=customers.filter(x=>x.id!==id);moveToTrash('customer',{...c});persist('cust');logActivity(`تم نقل قسم العملاء «${c.name}» للسلة`);return;}const s=sections.find(x=>x.id===id),fb=sections.find(x=>x.id!==id);if(!s||!fb)return showToast('لا يمكن حذف آخر قسم');const orp=tasks.filter(t=>t.section===id).map(t=>({...t}));tasks.forEach(t=>{if(t.section===id)t.section=fb.id;});sections=sections.filter(x=>x.id!==id);moveToTrash('section',{id:s.id,name:s.name,orphanedTasks:orp});persist('prod');logActivity(`تم نقل القسم «${s.name}» للسلة`);}
+function deleteSection(id,scope='production'){if(!getPerms().canDeleteDirect)return showToast('متاح للمدير فقط');openSectionMenuId=null;if(scope==='customers'){if(orders.some(o=>o.customerId===id))return showToast('لا يمكن الحذف لوجود طلبات');const c=customers.find(x=>x.id===id);if(!c)return;customers=customers.filter(x=>x.id!==id);moveToTrash('customer',{...c});persist('cust');logActivity(`تم نقل قسم العملاء «${c.name}» للسلة`);return;}const s=sections.find(x=>x.id===id),fb=sections.find(x=>x.id!==id);if(!s||!fb)return showToast('لا يمكن حذف آخر قسم');const orp=tasks.filter(t=>t.section===id).map(t=>({...t}));tasks.forEach(t=>{if(t.section===id)t.section=fb.id;});sections=sections.filter(x=>x.id!==id);moveToTrash('section',{id:s.id,name:s.name,orphanedTasks:orp});persist('prod');logActivity(`تم نقل القسم «${s.name}» للسلة`);}
 
-function openCustomer(){editingCustomerId=null;$('customerModalTitle').textContent='إضافة عميل';$('customerName').value='';showModal('customerModal');}
-function editCustomer(id){const c=customers.find(x=>x.id===id);if(!c)return;editingCustomerId=id;$('customerModalTitle').textContent='تعديل اسم العميل';$('customerName').value=c.name;showModal('customerModal');}
+function openCustomer(){if(!getPerms().canCreateCard)return showToast('غير مصرح لك');editingCustomerId=null;$('customerModalTitle').textContent='إضافة عميل';$('customerName').value='';showModal('customerModal');}
 function saveCustomer(){const n=$('customerName').value.trim();if(!n)return showToast('اكتب اسم العميل');if(editingCustomerId){const c=customers.find(x=>x.id===editingCustomerId);if(c)c.name=n;}else customers.push({id:'c'+Date.now(),name:n});closeModal('customerModal');persist('cust');logActivity(`تم حفظ العميل «${n}»`);}
-function deleteCustomer(id){if(orders.some(o=>o.customerId===id))return showToast('لا يمكن الحذف لوجود طلبات');const c=customers.find(x=>x.id===id);customers=customers.filter(x=>x.id!==id);if(c){moveToTrash('customer',{...c});persist('cust');logActivity(`تم نقل العميل «${c.name}» للسلة`);}}
-function toggleDone(id){const t=tasks.find(x=>x.id===id);if(!t)return;const ns=normalizeStatus(t)==='done'?'in_progress':'done';t.status=ns;t.done=ns==='done';addTaskHistory(t,ns==='done'?'إنهاء الكارت':'إرجاع للتنفيذ');persist('prod');logActivity(ns==='done'?`تم إنهاء «${t.title}»`:`تم إرجاع «${t.title}» للتنفيذ`);}
-function sendOrderToProduction(id){const o=orders.find(x=>x.id===id),secId=commandSectionId();if(!o||!secId)return showToast('أضف قسماً للتشغيل أولاً');const cn=customers.find(c=>c.id===o.customerId)?.name||'';const nt={id:'t'+Date.now(),title:o.title,customerName:cn,color:o.color||'',notes:o.notes||'',driveUrl:getDriveLink(o),sizes:{...(o.sizes||{})},image:o.image||'',section:secId,status:'new',done:false,createdAt:new Date().toISOString(),sourceOrderId:o.id,history:[]};addTaskHistory(nt,'تحويل من طلب عميل',`العميل: ${cn}`);tasks.push(nt);o.sent=true;persist('prod');persist('cust');logActivity(`تم إرسال «${o.title}» للتشغيل`);}
+
+function requestDeleteApproval(kind,id){
+  if(!getPerms().canRequestDelete)return showToast('غير مصرح لك');
+  const map={task:[tasks,'كرت تشغيل'],order:[orders,'طلب عميل'],stock:[stock,'موديل مخزن']},[arr,label]=map[kind]||[];
+  const item=arr?.find(x=>x.id===id);if(!item)return;
+  if(hasPendingDelete(kind,id))return showToast('طلب الحذف مسجل بالفعل بانتظار المدير');
+  deleteRequests.unshift({
+    id:'dr'+Date.now()+'_'+Math.random().toString(36).slice(2,5),
+    kind,itemId:id,label,title:item.title,
+    requestedBy:currentProfile?.email||actorName(),
+    status:'pending',createdAt:new Date().toISOString()
+  });
+  persist('trash');
+  logActivity(`تم إرسال طلب حذف «${item.title}» للمدير`);
+}
+function approveDeleteRequest(reqId){
+  if(!getPerms().canApproveDelete)return showToast('متاح للمدير فقط');
+  const req=deleteRequests.find(r=>r.id===reqId);if(!req)return;
+  req.status='approved';
+  deleteItem(req.kind,req.itemId);
+  deleteRequests=deleteRequests.filter(r=>r.id!==reqId);
+  persist('trash');
+  logActivity(`تم اعتماد وحذف «${req.title}»`);
+}
+function rejectDeleteRequest(reqId){
+  if(!getPerms().canApproveDelete)return showToast('متاح للمدير فقط');
+  const req=deleteRequests.find(r=>r.id===reqId);if(!req)return;
+  deleteRequests=deleteRequests.filter(r=>r.id!==reqId);
+  persist('trash');
+  logActivity(`تم رفض طلب حذف «${req.title}»`);
+}
+function renderDeleteRequests(){
+  const box=$('deleteRequestsSection');if(!box)return;
+  const pending=deleteRequests.filter(r=>r.status==='pending');
+  const canApprove=getPerms().canApproveDelete;
+  if(!pending.length){box.innerHTML='';return;}
+  box.innerHTML=`<div class="activity-log-head"><strong>طلبات حذف بانتظار موافقة المدير (${pending.length})</strong></div><div class="trash-grid">${pending.map(r=>`<article class="trash-card"><div class="trash-head"><strong>${esc(r.title)}</strong><span class="trash-type">${esc(r.label)}</span></div><div class="muted">بواسطة: ${esc(r.requestedBy)}</div>${canApprove?`<div class="task-actions" style="margin-top:10px"><button type="button" class="primary" onclick="approveDeleteRequest('${r.id}')">اعتماد وحذف</button><button type="button" class="danger" onclick="rejectDeleteRequest('${r.id}')">رفض</button></div>`:'<div class="muted" style="margin-top:8px">قيد المراجعة</div>'}</article>`).join('')}</div>`;
+}
+
 let pendingDeleteContext=null;
 function requestDeleteItem(kind,id){
+  if(!getPerms().canDeleteDirect)return requestDeleteApproval(kind,id);
   const map={task:[tasks,'الكارت'],order:[orders,'الطلب'],stock:[stock,'كرت المخزن']},[arr,label]=map[kind]||[];
   const it=arr?.find(x=>x.id===id);if(!it)return;
   pendingDeleteContext={target:'item',kind,id};
@@ -1059,6 +1203,7 @@ function requestDeleteItem(kind,id){
   showModal('confirmDeleteModal');
 }
 function requestDeleteSection(id,scope='production'){
+  if(!getPerms().canDeleteDirect)return showToast('متاح للمدير فقط');
   const list=scope==='customers'?customers:sections;
   const sec=list.find(x=>x.id===id);if(!sec)return;
   if(scope==='customers'&&orders.some(o=>o.customerId===id))return showToast('لا يمكن الحذف لوجود طلبات');
@@ -1069,8 +1214,8 @@ function requestDeleteSection(id,scope='production'){
   showModal('confirmDeleteModal');
 }
 function requestDeleteCustomSection(pageId,secId){
+  if(!getPerms().canDeleteDirect)return showToast('متاح للمدير فقط');
   const p=getCustomPage(pageId);const sec=p?.sections.find(x=>x.id===secId);if(!p||!sec)return;
-  if(p.sections.length===0)return showToast('لا توجد أقسام للحذف');
   pendingDeleteContext={target:'custom_section',pageId,secId};
   $('confirmDeleteBtn').textContent='نعم، حذف القسم';
   $('confirmDeleteText').textContent=`هل أنت متأكد من حذف القسم «${sec.name}» من واجهة «${p.name}»؟`;
@@ -1095,16 +1240,21 @@ function deleteItem(kind,id){
   const map={task:[tasks,'prod','الكارت'],order:[orders,'cust','الطلب'],stock:[stock,'stock','موديل المخزن']},[arr,pk,label]=map[kind];
   const it=arr.find(x=>x.id===id);if(!it)return;
   if(kind==='task')tasks=tasks.filter(x=>x.id!==id);if(kind==='order')orders=orders.filter(x=>x.id!==id);if(kind==='stock')stock=stock.filter(x=>x.id!==id);
+  deleteRequests=deleteRequests.filter(r=>!(r.kind===kind&&r.itemId===id));
   moveToTrash(kind,{...it});persist(pk);logActivity(`تم نقل ${label} «${it.title}» إلى سلة المحذوفات`);
 }
 
 function moveToTrash(type,payload){trash.unshift({id:'tr'+Date.now()+'_'+Math.random().toString(36).slice(2,5),type,deletedAt:new Date().toLocaleString('ar-EG'),payload});persist('trash');}
 function renderTrash(){
-  $('trashCountBadge').textContent=String(trash.length);
+  const pendingCount=deleteRequests.filter(r=>r.status==='pending').length;
+  $('trashCountBadge').textContent=String(trash.length+pendingCount);
+  const canApprove=getPerms().canApproveDelete;
+  $('trashAdminControls').style.display=canApprove?'flex':'none';
   const labels={section:'قسم',task:'كرت تشغيل',customer:'عميل',order:'طلب عميل',stock:'مخزن'};
-  $('trashList').innerHTML=trash.length?trash.map(e=>`<article class="trash-card"><div class="trash-head"><strong>${esc(e.payload?.name||e.payload?.title||'عنصر')}</strong><span class="trash-type">${labels[e.type]||'عنصر'}</span></div><div class="muted">${esc(e.deletedAt||'')}</div>${e.payload?.sizes?`<div class="sizes-line">${sizeSummary(e.payload.sizes)} · <b>${totalOf(e.payload.sizes)} زوج</b></div>`:''}<div class="task-actions" style="margin-top:10px"><button type="button" class="primary" onclick="restoreFromTrash('${e.id}')">استعادة</button><button type="button" class="danger" onclick="deleteTrashForever('${e.id}')">حذف نهائي</button></div></article>`).join(''):'<div class="empty">سلة المحذوفات فارغة</div>';
+  $('trashList').innerHTML=trash.length?trash.map(e=>`<article class="trash-card"><div class="trash-head"><strong>${esc(e.payload?.name||e.payload?.title||'عنصر')}</strong><span class="trash-type">${labels[e.type]||'عنصر'}</span></div><div class="muted">${esc(e.deletedAt||'')}</div>${e.payload?.sizes?`<div class="sizes-line">${sizeSummary(e.payload.sizes)} · <b>${totalOf(e.payload.sizes)} زوج</b></div>`:''}${canApprove?`<div class="task-actions" style="margin-top:10px"><button type="button" class="primary" onclick="restoreFromTrash('${e.id}')">استعادة</button><button type="button" class="danger" onclick="deleteTrashForever('${e.id}')">حذف نهائي</button></div>`:''}</article>`).join(''):'<div class="empty">سلة المحذوفات فارغة</div>';
 }
 function restoreFromTrash(id){
+  if(!getPerms().canApproveDelete)return showToast('متاح للمدير فقط');
   const i=trash.findIndex(x=>x.id===id);if(i<0)return;const e=trash[i],p=e.payload||{};
   if(e.type==='section'){if(!sections.some(s=>s.id===p.id))sections.push({id:p.id||('s'+Date.now()),name:p.name||'قسم',collapsed:false});(p.orphanedTasks||[]).forEach(t=>tasks.push({...t,section:p.id||commandSectionId()}));trash.splice(i,1);persist('trash');persist('prod');}
   else if(e.type==='task'){tasks.push({...p,section:sections.some(s=>s.id===p.section)?p.section:commandSectionId()});trash.splice(i,1);persist('trash');persist('prod');}
@@ -1113,14 +1263,14 @@ function restoreFromTrash(id){
   else if(e.type==='stock'){stock.push({...p});trash.splice(i,1);persist('trash');persist('stock');}
   logActivity(`تمت استعادة «${p.name||p.title||'عنصر'}»`);
 }
-function deleteTrashForever(id){trash=trash.filter(x=>x.id!==id);persist('trash');logActivity('تم حذف عنصر نهائياً من السلة');}
-function emptyTrash(){if(!trash.length)return showToast('السلة فارغة');trash=[];persist('trash');logActivity('تم تفريغ سلة المحذوفات');}
+function deleteTrashForever(id){if(!getPerms().canApproveDelete)return showToast('متاح للمدير فقط');trash=trash.filter(x=>x.id!==id);persist('trash');logActivity('تم حذف عنصر نهائياً من السلة');}
+function emptyTrash(){if(!getPerms().canApproveDelete)return showToast('متاح للمدير فقط');if(!trash.length)return showToast('السلة فارغة');trash=[];persist('trash');logActivity('تم تفريغ سلة المحذوفات');}
 
 let dragSec=null,dragTask=null,insertTarget=null;
 const clearMarks=()=>{document.querySelectorAll('.drop-target,.task-drop-target,.task-insert-before').forEach(el=>el.classList.remove('drop-target','task-drop-target','task-insert-before'));insertTarget=null;};
 document.addEventListener('pointerdown',e=>{
   const sh=e.target.closest('.drag-handle'),th=e.target.closest('.task-drag-handle');
-  if(sh){dragSec=sh.closest('.column[data-section-id]')?.dataset.sectionId;sh.closest('.column')?.classList.add('dragging');document.body.classList.add('is-dragging-item');}
+  if(sh&&getPerms().canMoveAnyDept){dragSec=sh.closest('.column[data-section-id]')?.dataset.sectionId;sh.closest('.column')?.classList.add('dragging');document.body.classList.add('is-dragging-item');}
   else if(th){dragTask=th.closest('.task[data-task-id]')?.dataset.taskId;th.closest('.task')?.classList.add('dragging-task');document.body.classList.add('is-dragging-item');}
 });
 document.addEventListener('pointermove',e=>{
@@ -1138,6 +1288,10 @@ document.addEventListener('pointerup',e=>{
     document.querySelector(`.task[data-task-id="${id}"]`)?.classList.remove('dragging-task');clearMarks();dragTask=null;
     const fi=tasks.findIndex(t=>t.id===id);if(fi<0)return;
     const oldSec=tasks[fi].section,destSec=tc?.dataset.sectionId||tasks.find(t=>t.id===tid)?.section;if(!destSec)return;
+    if(oldSec!==destSec&&!canStaffMoveTask(tasks[fi],destSec)){
+      showToast('غير مسموح للموظف بنقل الكرت إلا من قسمه إلى القسم التالي فقط');
+      return;
+    }
     const[mt]=tasks.splice(fi,1);mt.section=destSec;
     const ii=tid&&tid!==id?tasks.findIndex(t=>t.id===tid):-1;if(ii>=0)tasks.splice(ii,0,mt);else tasks.push(mt);
     if(oldSec!==destSec){if(normalizeStatus(mt)==='new'){mt.status='in_progress';mt.done=false;}const fn=sections.find(s=>s.id===oldSec)?.name||'سابق',dn=sections.find(s=>s.id===destSec)?.name||'قسم';addTaskHistory(mt,'نقل بين الأقسام',`بواسطة ${actorName()}`,{fromSection:fn,toSection:dn,movedAt:new Date().toISOString()});logActivity(`تم نقل «${mt.title}» إلى «${dn}»`);}
@@ -1151,248 +1305,105 @@ document.addEventListener('click',e=>{
   if(!e.target.closest('#pageMenuWrap'))closePageMenu();
 });
 
-
 function getCustomPage(pageId){return customPages.find(p=>p.id===pageId)||null;}
 const getBuiltInPageTitle=key=>({production:'التشغيل',customers:'طلبات العملاء',stock:'المخزن'})[key]||key;
 function getPageTitle(key){
-  if(typeof key==='string'&&key.startsWith('custom:')){
-    const p=getCustomPage(key.slice(7));
-    return p?.name||'واجهة مخصصة';
-  }
-  const saved=String(pageTitles?.[key]||'').trim();
-  return saved||getBuiltInPageTitle(key);
+  if(typeof key==='string'&&key.startsWith('custom:')){const p=getCustomPage(key.slice(7));return p?.name||'واجهة مخصصة';}
+  const saved=String(pageTitles?.[key]||'').trim();return saved||getBuiltInPageTitle(key);
 }
 function applyPageTitlesToDOM(){
   const prodH1=document.querySelector('#page-production .heading h1');
-  const prodSub=document.querySelector('#page-production .heading .muted');
-  const prodBar=document.querySelector('#page-production .toolbar h2');
   const prodTitle=getPageTitle('production');
   if(prodH1)prodH1.textContent=prodTitle;
-  if(prodSub)prodSub.textContent=prodTitle;
-  if(prodBar)prodBar.textContent=prodTitle;
-
-  const custH1=document.querySelector('#page-customers .heading h1');
-  const custTitle=getPageTitle('customers');
-  if(custH1)custH1.textContent=custTitle;
-
-  const stockH1=document.querySelector('#page-stock .heading h1');
-  const stockTitle=getPageTitle('stock');
-  if(stockH1)stockH1.textContent=stockTitle;
 }
-function togglePageMenu(e){
-  e?.stopPropagation();
-  openSectionMenuId=null;
-  document.querySelectorAll('.col-menu.open').forEach(m=>{if(m.id!=='pageMenu')m.classList.remove('open');});
-  syncPageMenuState();
-  $('pageMenu')?.classList.toggle('open');
-}
+function togglePageMenu(e){e?.stopPropagation();if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');openSectionMenuId=null;document.querySelectorAll('.col-menu.open').forEach(m=>{if(m.id!=='pageMenu')m.classList.remove('open');});syncPageMenuState();$('pageMenu')?.classList.toggle('open');}
 function closePageMenu(){$('pageMenu')?.classList.remove('open');}
 function syncPageMenuState(){
   const cur=$('pageSelect')?.value||'production';
-  const addBtn=$('pageMenuAddSectionBtn');
-  const delBtn=$('pageMenuDeletePageBtn');
-  if(addBtn){
-    if(cur==='stock'){addBtn.style.display='';addBtn.textContent='إضافة كارت مخزن';}
-    else if(cur==='customers'){addBtn.style.display='';addBtn.textContent='إضافة قسم (عميل)';}
-    else{addBtn.style.display='';addBtn.textContent='إضافة قسم';}
-  }
-  if(delBtn){
-    delBtn.style.display='';
-    delBtn.textContent=`حذف ${getPageTitle(cur)}`;
-  }
+  const addBtn=$('pageMenuAddSectionBtn'),delBtn=$('pageMenuDeletePageBtn');
+  if(addBtn)addBtn.textContent=cur==='stock'?'إضافة كارت مخزن':cur==='customers'?'إضافة قسم (عميل)':'إضافة قسم';
+  if(delBtn)delBtn.textContent=`حذف ${getPageTitle(cur)}`;
 }
 function addSectionForCurrentPage(){
   const cur=$('pageSelect')?.value||'production';
-  if(cur==='stock')openForm('stock');
-  else if(cur==='customers')openCustomer();
-  else if(cur.startsWith('custom:'))addCustomSection(cur.slice(7));
-  else if(cur==='production')openSection('production');
+  if(cur==='stock')openForm('stock');else if(cur==='customers')openCustomer();else if(cur.startsWith('custom:'))addCustomSection(cur.slice(7));else if(cur==='production')openSection('production');
 }
 let renamingPageKey=null;
-function openRenamePageModal(){
-  const cur=$('pageSelect')?.value||'production';
-  if(cur==='__add_new_page__')return;
-  renamingPageKey=cur;
-  $('renamePageInput').value=getPageTitle(cur);
-  showModal('renamePageModal');
-  setTimeout(()=>$('renamePageInput')?.focus(),50);
-}
+function openRenamePageModal(){if(!getPerms().canAccessDevTools)return;const cur=$('pageSelect')?.value||'production';if(cur==='__add_new_page__')return;renamingPageKey=cur;$('renamePageInput').value=getPageTitle(cur);showModal('renamePageModal');}
 function saveRenamedPage(){
-  const key=renamingPageKey;
-  if(!key)return;
-  const newName=$('renamePageInput').value.trim();
-  if(!newName)return showToast('اكتب اسم الواجهة أولاً');
-  if(key.startsWith('custom:')){
-    const p=getCustomPage(key.slice(7));
-    if(!p)return;
-    p.name=newName;
-    writeStorage('tf_custom_pages',customPages);
-    renderCustomPages();
-  }else{
-    pageTitles[key]=newName;
-    writeStorage('tf_page_titles',pageTitles);
-    syncPageSelect();
-    applyPageTitlesToDOM();
-  }
-  const active=document.querySelector('.app-page:not([hidden])');
-  if(active){
-    const id=active.id;
-    if(id==='page-production')showPage('production');
-    else if(id==='page-customers')showPage('customers');
-    else if(id==='page-stock')showPage('stock');
-    else if(id.startsWith('page-custom-'))showPage('custom:'+id.replace('page-custom-',''));
-  }
-  scheduleCloudSave();
-  closeModal('renamePageModal');
-  renamingPageKey=null;
-  logActivity(`تم تعديل اسم الواجهة إلى «${newName}»`);
+  const key=renamingPageKey;if(!key)return;const newName=$('renamePageInput').value.trim();if(!newName)return showToast('اكتب اسم الواجهة أولاً');
+  if(key.startsWith('custom:')){const p=getCustomPage(key.slice(7));if(!p)return;p.name=newName;writeStorage('tf_custom_pages',customPages);renderCustomPages();}
+  else{pageTitles[key]=newName;writeStorage('tf_page_titles',pageTitles);syncPageSelect();applyPageTitlesToDOM();}
+  scheduleCloudSave();closeModal('renamePageModal');renamingPageKey=null;logActivity(`تم تعديل اسم الواجهة إلى «${newName}»`);
 }
 function syncPageSelect(){
   const sel=$('pageSelect');if(!sel)return;
   const cur=sel.value;
-  sel.innerHTML=`<option value="production">${esc(getPageTitle('production'))}</option><option value="customers">${esc(getPageTitle('customers'))}</option><option value="stock">${esc(getPageTitle('stock'))}</option>`
-    +customPages.map(p=>`<option value="custom:${esc(p.id)}">${esc(p.name)}</option>`).join('')
-    +'<option value="__add_new_page__">＋ إضافة واجهة جديدة...</option>';
-  if(cur&&[...sel.options].some(o=>o.value===cur&&o.value!=='__add_new_page__'))sel.value=cur;
-}
-function syncPageSelectValue(){
-  const sel=$('pageSelect');if(!sel)return;
-  const active=document.querySelector('.app-page:not([hidden])');
-  if(!active)return;
-  if(active.id==='page-production')sel.value='production';
-  else if(active.id==='page-customers')sel.value='customers';
-  else if(active.id==='page-stock')sel.value='stock';
-  else if(active.id.startsWith('page-custom-'))sel.value='custom:'+active.id.replace('page-custom-','');
-}
-function handlePageSelectChange(val){
-  if(val==='__add_new_page__'){
-    $('newPageName').value='';
-    showModal('newPageModal');setTimeout(()=>$('newPageName')?.focus(),50);return;
+  const canAll=getPerms().canViewAllPages;
+  const opts=[`<option value="production">${esc(getPageTitle('production'))}</option>`];
+  if(canAll){
+    opts.push(`<option value="customers">${esc(getPageTitle('customers'))}</option>`);
+    opts.push(`<option value="stock">${esc(getPageTitle('stock'))}</option>`);
+    customPages.forEach(p=>opts.push(`<option value="custom:${esc(p.id)}">${esc(p.name)}</option>`));
+    if(getPerms().canAccessDevTools)opts.push('<option value="__add_new_page__">＋ إضافة واجهة جديدة...</option>');
   }
+  sel.innerHTML=opts.join('');
+  if(cur&&[...sel.options].some(o=>o.value===cur&&o.value!=='__add_new_page__'))sel.value=cur;
+  else sel.value='production';
+}
+function syncPageSelectValue(){syncPageSelect();}
+function handlePageSelectChange(val){
+  if(val==='__add_new_page__'){if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');$('newPageName').value='';showModal('newPageModal');return;}
   showPage(val);
 }
 function createCustomPage(){
-  const name=$('newPageName').value.trim();
-  if(!name)return showToast('اكتب اسم الواجهة أولاً');
-  const id='p'+Date.now();
-  customPages.push({id,name,sections:[],tasks:[]});
-  writeStorage('tf_custom_pages',customPages);scheduleCloudSave();
-  closeModal('newPageModal');renderCustomPages();syncPageSelect();showPage('custom:'+id);
-  logActivity(`تمت إضافة واجهة «${name}»`);
-}
-function renameCustomPage(pageId){
-  const p=getCustomPage(pageId);if(!p)return;
-  const n=prompt('تسمية الواجهة الجديدة:',p.name);if(!n||!n.trim())return;
-  p.name=n.trim();writeStorage('tf_custom_pages',customPages);scheduleCloudSave();
-  renderCustomPages();syncPageSelect();showPage('custom:'+pageId);logActivity(`تمت إعادة تسمية الواجهة إلى «${p.name}»`);
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
+  const name=$('newPageName').value.trim();if(!name)return showToast('اكتب اسم الواجهة أولاً');
+  const id='p'+Date.now();customPages.push({id,name,sections:[],tasks:[]});
+  writeStorage('tf_custom_pages',customPages);scheduleCloudSave();closeModal('newPageModal');renderCustomPages();syncPageSelect();showPage('custom:'+id);logActivity(`تمت إضافة واجهة «${name}»`);
 }
 function deleteCurrentPage(){
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
   const cur=getCurrentActivePage();
-  if(typeof cur==='string'&&cur.startsWith('custom:')){
-    deleteCustomPage(cur.slice(7));
-    return;
-  }
-  const title=getPageTitle(cur);
-  if(!confirm(`حذف واجهة «${title}» وتفريغ محتواها؟`))return;
-  if(cur==='production'){
-    const kept=sections.slice(0,1);
-    const keepId=kept[0]?.id||'s0';
-    if(!kept.length)kept.push({id:keepId,name:'أوامر التشغيل',collapsed:false});
-    tasks.forEach(t=>moveToTrash('task',{...t}));
-    sections.slice(1).forEach(s=>moveToTrash('section',{id:s.id,name:s.name,orphanedTasks:[]}));
-    sections=kept;
-    tasks=[];
-    persist('prod');
-  }else if(cur==='customers'){
-    orders.forEach(o=>moveToTrash('order',{...o}));
-    customers.forEach(c=>moveToTrash('customer',{...c}));
-    orders=[];
-    customers=[];
-    persist('cust');
-  }else if(cur==='stock'){
-    stock.forEach(s=>moveToTrash('stock',{...s}));
-    stock=[];
-    persist('stock');
-  }
+  if(typeof cur==='string'&&cur.startsWith('custom:')){deleteCustomPage(cur.slice(7));return;}
+  const title=getPageTitle(cur);if(!confirm(`حذف واجهة «${title}» وتفريغ محتواها؟`))return;
+  if(cur==='production'){const kept=sections.slice(0,1);if(!kept.length)kept.push({id:'s0',name:'أوامر التشغيل',collapsed:false});tasks.forEach(t=>moveToTrash('task',{...t}));sections.slice(1).forEach(s=>moveToTrash('section',{id:s.id,name:s.name,orphanedTasks:[]}));sections=kept;tasks=[];persist('prod');}
+  else if(cur==='customers'){orders.forEach(o=>moveToTrash('order',{...o}));customers.forEach(c=>moveToTrash('customer',{...c}));orders=[];customers=[];persist('cust');}
+  else if(cur==='stock'){stock.forEach(s=>moveToTrash('stock',{...s}));stock=[];persist('stock');}
   logActivity(`تم حذف واجهة «${title}»`);
 }
 function deleteCustomPage(pageId){
-  const p=getCustomPage(pageId);if(!p)return;
-  if(!confirm(`حذف واجهة «${p.name}» بالكامل؟`))return;
-  customPages=customPages.filter(x=>x.id!==pageId);
-  writeStorage('tf_custom_pages',customPages);scheduleCloudSave();
-  renderCustomPages();syncPageSelect();showPage('production');logActivity(`تم حذف واجهة «${p.name}»`);
+  const p=getCustomPage(pageId);if(!p)return;if(!confirm(`حذف واجهة «${p.name}» بالكامل؟`))return;
+  customPages=customPages.filter(x=>x.id!==pageId);writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();syncPageSelect();showPage('production');logActivity(`تم حذف واجهة «${p.name}»`);
 }
-function addCustomSection(pageId){
-  const p=getCustomPage(pageId);if(!p)return;
-  editingSectionId=null;
-  sectionScope='custom:'+pageId;
-  $('sectionModalTitle').textContent=`إضافة قسم في «${p.name}»`;
-  $('sectionName').value='';
-  showModal('sectionModal');
-}
-function renameCustomSection(pageId,secId){
-  const p=getCustomPage(pageId);const s=p?.sections.find(x=>x.id===secId);if(!s)return;
-  const n=prompt('تسمية القسم:',s.name);if(!n||!n.trim())return;
-  const curPage=getCurrentActivePage();s.name=n.trim();writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();showPage(curPage);
-}
-function toggleCustomSectionFold(pageId,secId){
-  const p=getCustomPage(pageId);const s=p?.sections.find(x=>x.id===secId);if(!s)return;
-  const curPage=getCurrentActivePage();openSectionMenuId=null;s.collapsed=!s.collapsed;writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();showPage(curPage);
-}
-function deleteCustomTask(pageId,taskId){
-  const p=getCustomPage(pageId);if(!p)return;
-  const t=p.tasks.find(x=>x.id===taskId);if(!t)return;
-  p.tasks=p.tasks.filter(x=>x.id!==taskId);moveToTrash('task',{...t,_customPageId:pageId});
-  const curPage=getCurrentActivePage();writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();showPage(curPage);logActivity(`تم نقل الكارت «${t.title}» للسلة`);
-}
+function addCustomSection(pageId){if(!getPerms().canAccessDevTools)return;const p=getCustomPage(pageId);if(!p)return;editingSectionId=null;sectionScope='custom:'+pageId;$('sectionModalTitle').textContent=`إضافة قسم في «${p.name}»`;$('sectionName').value='';showModal('sectionModal');}
+function renameCustomSection(pageId,secId){if(!getPerms().canEditCard)return;const p=getCustomPage(pageId);const s=p?.sections.find(x=>x.id===secId);if(!s)return;const n=prompt('تسمية القسم:',s.name);if(!n||!n.trim())return;const curPage=getCurrentActivePage();s.name=n.trim();writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();showPage(curPage);}
+function toggleCustomSectionFold(pageId,secId){const p=getCustomPage(pageId);const s=p?.sections.find(x=>x.id===secId);if(!s)return;const curPage=getCurrentActivePage();openSectionMenuId=null;s.collapsed=!s.collapsed;writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();showPage(curPage);}
+function deleteCustomTask(pageId,taskId){if(!getPerms().canDeleteDirect)return showToast('متاح للمدير فقط');const p=getCustomPage(pageId);if(!p)return;const t=p.tasks.find(x=>x.id===taskId);if(!t)return;p.tasks=p.tasks.filter(x=>x.id!==taskId);moveToTrash('task',{...t,_customPageId:pageId});const curPage=getCurrentActivePage();writeStorage('tf_custom_pages',customPages);scheduleCloudSave();renderCustomPages();showPage(curPage);logActivity(`تم نقل الكارت «${t.title}» للسلة`);}
 function renderCustomPages(){
   const wrap=$('customPagesContainer');if(!wrap)return;
   syncPageSelect();
+  const perms=getPerms();
   wrap.innerHTML=customPages.map(p=>{
     const secs=Array.isArray(p.sections)?p.sections:[];
     const tks=Array.isArray(p.tasks)?p.tasks:[];
-    const doneCnt=tks.filter(t=>normalizeStatus(t)==='done').length;
     const colsHtml=secs.map(sec=>{
       const list=tks.filter(t=>t.section===sec.id);
       const cardsHtml=list.map(t=>{
-        const tTotal=totalOf(t.sizes);
-        const menuKey=`ctask_${p.id}_${t.id}`;
-        return `<article class="task" data-custom-page="${esc(p.id)}" data-task-id="${esc(t.id)}">
-          <div class="task-drag-row"><span class="task-drag-handle">⠿</span><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('${menuKey}',event)">⋮</button><div class="col-menu${openSectionMenuId===menuKey?' open':''}" data-menu-for="${menuKey}"><button type="button" onclick="openForm('custom_task','${t.id}',{pageId:'${p.id}'});openSectionMenuId=null;">تعديل الكرت</button><button type="button" class="danger" onclick="deleteCustomTask('${p.id}','${t.id}');openSectionMenuId=null;">حذف الكرت</button></div></div></div>
-          ${t.image?`<img class="card-image" src="${esc(t.image)}" style="margin-top:0">`:''}
-          <strong>${esc(t.title)}</strong>
-          ${(t.customerName||tTotal)?`<div class="order-top-row"><span class="order-cust-label">${t.customerName?`العميل: ${esc(t.customerName)}`:'بدون عميل'}</span><span class="order-total-badge">الإجمالي: ${tTotal}</span></div>`:''}
-          ${renderMetaChips('',t.color,t.createdAt)}${renderSizeBoxes(t.sizes)}${t.notes?`<p style="margin-top:8px">${esc(t.notes)}</p>`:''}
-        </article>`;
+        const tTotal=totalOf(t.sizes),menuKey=`ctask_${p.id}_${t.id}`;
+        return `<article class="task" data-custom-page="${esc(p.id)}" data-task-id="${esc(t.id)}"><div class="task-drag-row"><span class="task-drag-handle">⠿</span><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('${menuKey}',event)">⋮</button><div class="col-menu${openSectionMenuId===menuKey?' open':''}" data-menu-for="${menuKey}">${renderTaskMenuItems('custom_task',t.id,p.id)}</div></div></div>${t.image?`<img class="card-image" src="${esc(t.image)}" style="margin-top:0">`:''}<strong>${esc(t.title)}</strong>${(t.customerName||tTotal)?`<div class="order-top-row"><span class="order-cust-label">${t.customerName?`العميل: ${esc(t.customerName)}`:'بدون عميل'}</span><span class="order-total-badge">الإجمالي: ${tTotal}</span></div>`:''}${renderMetaChips('',t.color,t.createdAt)}${renderSizeBoxes(t.sizes)}${t.notes?`<p style="margin-top:8px">${esc(t.notes)}</p>`:''}</article>`;
       }).join('');
       const secMenuKey=`csec_${p.id}_${sec.id}`;
-      return `<section class="column${sec.collapsed?' collapsed':''}" data-custom-page="${esc(p.id)}" data-section-id="${esc(sec.id)}">
-        <div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="${esc(sec.name)}">${esc(sec.name)}</span><span class="count">${list.length}</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleCustomSectionFold('${p.id}','${sec.id}')">&lt;&gt;</button><div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('${secMenuKey}',event)">⋮</button><div class="col-menu${openSectionMenuId===secMenuKey?' open':''}" data-menu-for="${secMenuKey}"><button type="button" onclick="renameCustomSection('${p.id}','${sec.id}');openSectionMenuId=null;">تسمية القسم</button><button type="button" onclick="openForm('custom_task',null,{pageId:'${p.id}',secId:'${sec.id}'});openSectionMenuId=null;">إضافة كرت</button><button type="button" class="danger" onclick="requestDeleteCustomSection('${p.id}','${sec.id}');openSectionMenuId=null;">حذف القسم</button></div></div></div></div>
-        <div class="cards">${cardsHtml||'<div class="empty">لا توجد كروت</div>'}</div>
-      </section>`;
+      return `<section class="column${sec.collapsed?' collapsed':''}" data-custom-page="${esc(p.id)}" data-section-id="${esc(sec.id)}"><div class="col-head"><div class="col-head-main"><span class="drag-handle">⠿</span><span class="col-title" title="${esc(sec.name)}">${esc(sec.name)}</span><span class="count">${list.length}</span></div><div class="col-head-actions"><button type="button" class="icon-btn" onclick="toggleCustomSectionFold('${p.id}','${sec.id}')">&lt;&gt;</button>${perms.canEditCard?`<div class="col-menu-wrap"><button type="button" class="icon-btn" onclick="toggleSectionMenu('${secMenuKey}',event)">⋮</button><div class="col-menu${openSectionMenuId===secMenuKey?' open':''}" data-menu-for="${secMenuKey}"><button type="button" onclick="renameCustomSection('${p.id}','${sec.id}');openSectionMenuId=null;">تسمية القسم</button>${perms.canCreateCard?`<button type="button" onclick="openForm('custom_task',null,{pageId:'${p.id}',secId:'${sec.id}'});openSectionMenuId=null;">إضافة كرت</button>`:''}${perms.canDeleteDirect?`<button type="button" class="danger" onclick="requestDeleteCustomSection('${p.id}','${sec.id}');openSectionMenuId=null;">حذف القسم</button>`:''}</div></div>`:''}</div></div><div class="cards">${cardsHtml||'<div class="empty">لا توجد كروت</div>'}</div></section>`;
     }).join('');
-    const hasContent=secs.length>0||tks.length>0;
-    const headerBlock=hasContent?`
-      <div class="heading">
-        <div><h1>${esc(p.name)}</h1></div>
-      </div>
-      <div class="summary">
-        <div class="stat"><b>${secs.length}</b><span class="muted">عدد الأقسام</span></div>
-        <div class="stat"><b>${tks.length}</b><span class="muted">إجمالي الكروت</span></div>
-        <div class="stat"><b>${doneCnt}</b><span class="muted">مهام مكتملة</span></div>
-      </div>
-      <div class="toolbar"><h2>${esc(p.name)}</h2></div>`:'';
-    return `<div id="page-custom-${esc(p.id)}" class="app-page" hidden>${headerBlock}
-      <div class="board"><div class="lane">${colsHtml||'<div class="empty">لا توجد أقسام بعد — استخدم قائمة الثلاث نقاط (⋮) لإضافة قسم</div>'}</div></div>
-    </div>`;
+    return `<div id="page-custom-${esc(p.id)}" class="app-page" hidden><div class="board"><div class="lane">${colsHtml||'<div class="empty">لا توجد أقسام بعد</div>'}</div></div></div>`;
   }).join('');
-  const active=document.querySelector('.app-page:not([hidden])');
-  if(!active)showPage('production');
 }
 function showPage(p){
-  const isCustom=typeof p==='string'&&p.startsWith('custom:')&&getCustomPage(p.slice(7));
-  const t=isCustom?p:(['production','customers','stock'].includes(p)?p:'production');
+  const canAll=getPerms().canViewAllPages;
+  const isCustom=canAll&&typeof p==='string'&&p.startsWith('custom:')&&getCustomPage(p.slice(7));
+  const allowedBuiltIn=canAll?['production','customers','stock']:['production'];
+  const t=isCustom?p:(allowedBuiltIn.includes(p)?p:'production');
   const targetId=isCustom?('page-custom-'+t.slice(7)):('page-'+t);
   const pages=[...document.querySelectorAll('.app-page')];
   const matched=pages.some(x=>x.id===targetId);
@@ -1406,19 +1417,18 @@ function showPage(p){
 function loadData(){
   const rs=readStorage('tf_sections',INITIAL_SECTIONS.map((name,i)=>({id:'s'+i,name,collapsed:false})));
   sections=(Array.isArray(rs)&&rs.length?rs:INITIAL_SECTIONS.map((name,i)=>({id:'s'+i,name,collapsed:false}))).map(s=>({...s,collapsed:Boolean(s.collapsed)}));
-  tasks=readStorage('tf_tasks',[{id:'t1',title:'تجهيز طلبية تجريبية',customerName:'عميل 1',color:'أسود',notes:'',section:'s1',sizes:defaultSizes(),image:'',status:'in_progress',done:false,createdAt:new Date().toISOString(),history:[]},{id:'t2',title:'أمر تشغيل رقم 101',customerName:'عميل 2',color:'بني',notes:'',section:'s0',sizes:{37:2,38:3,39:2,40:1,41:0},image:'',status:'new',done:false,createdAt:new Date().toISOString(),history:[]}]);
-  customers=readStorage('tf_customers',['عميل 1','عميل 2','عميل 3'].map((name,i)=>({id:'c'+(i+1),name})));
-  orders=readStorage('tf_customer_orders',[]);stock=readStorage('tf_stock',[]);
+  tasks=readStorage('tf_tasks',[]);
+  customers=readStorage('tf_customers',[]);orders=readStorage('tf_customer_orders',[]);stock=readStorage('tf_stock',[]);
   colors=readStorage('tf_colors',[...INITIAL_COLORS]);if(!Array.isArray(colors)||!colors.length)colors=[...INITIAL_COLORS];
-  driveLinks=readStorage('tf_drive_links',{});trash=readStorage('tf_trash',[]);notifications=readStorage('tf_notifications',[]);
+  driveLinks=readStorage('tf_drive_links',{});trash=readStorage('tf_trash',[]);deleteRequests=readStorage('tf_delete_requests',[]);notifications=readStorage('tf_notifications',[]);
   lastExportedAt=String(readStorage('tf_last_exported_at','')||'');
   const bg=readStorage('tf_page_bg',null);if(bg&&typeof bg==='object')pageBg={url:sanitizeBgUrl(bg.url||''),scrim:Number(bg.scrim??0.55),opacity:Number(bg.opacity??1)};applyPageBg(pageBg);
   customPages=readStorage('tf_custom_pages',[]);if(!Array.isArray(customPages))customPages=[];
   const pt=readStorage('tf_page_titles',null);if(pt&&typeof pt==='object')pageTitles={production:'التشغيل',customers:'طلبات العملاء',stock:'المخزن',...pt};
-  renderProduction();renderCustomers();renderStock();renderCustomPages();applyPageTitlesToDOM();renderTrash();renderNotifications();
+  renderProduction();renderCustomers();renderStock();renderCustomPages();applyPageTitlesToDOM();renderTrash();renderDeleteRequests();renderNotifications();applyRolePermissionsUI();
 }
 
-const buildBackup=()=>({version:7,exportedAt:new Date().toISOString(),activePage:$('pageSelect').value,sections,tasks,customers,orders,stock,customPages,pageTitles,colors,driveLinks,trash,notifications,pageBg});
+const buildBackup=()=>({version:7,exportedAt:new Date().toISOString(),activePage:$('pageSelect').value,sections,tasks,customers,orders,stock,customPages,pageTitles,colors,driveLinks,trash,deleteRequests,notifications,pageBg});
 function applyBackup(d){
   if(!d||typeof d!=='object')return false;
   if(Array.isArray(d.sections)&&d.sections.length){sections=d.sections;writeStorage('tf_sections',sections);}
@@ -1431,6 +1441,7 @@ function applyBackup(d){
   if(Array.isArray(d.colors)&&d.colors.length){colors=d.colors;writeStorage('tf_colors',colors);}
   if(d.driveLinks&&typeof d.driveLinks==='object'){driveLinks=d.driveLinks;writeStorage('tf_drive_links',driveLinks);}
   if(Array.isArray(d.trash)){trash=d.trash;writeStorage('tf_trash',trash);}
+  if(Array.isArray(d.deleteRequests)){deleteRequests=d.deleteRequests;writeStorage('tf_delete_requests',deleteRequests);}
   if(Array.isArray(d.notifications)){notifications=d.notifications;writeStorage('tf_notifications',notifications);}
   if(d.exportedAt){lastExportedAt=d.exportedAt;writeStorage('tf_last_exported_at',lastExportedAt);}
   if(d.pageBg&&typeof d.pageBg==='object'){pageBg={url:sanitizeBgUrl(d.pageBg.url||''),scrim:Number(d.pageBg.scrim??0.55),opacity:Number(d.pageBg.opacity??1)};writeStorage('tf_page_bg',pageBg);applyPageBg(pageBg);}
@@ -1438,6 +1449,7 @@ function applyBackup(d){
 }
 function downloadFile(blob,name){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);}
 function exportHtmlSnapshot(){
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
   const p=buildBackup();lastExportedAt=p.exportedAt;writeStorage('tf_last_exported_at',lastExportedAt);
   const clone=document.documentElement.cloneNode(true);
   clone.querySelectorAll('#app-embedded-data').forEach(el=>el.remove());
@@ -1447,70 +1459,45 @@ function exportHtmlSnapshot(){
   downloadFile(new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html;charset=utf-8'}),`company_snapshot_${new Date().toISOString().slice(0,10)}.html`);
   logActivity('تم حفظ نسخة HTML');
 }
-function exportBackupJson(){downloadFile(new Blob([JSON.stringify(buildBackup(),null,2)],{type:'application/json;charset=utf-8'}),`company_backup_${new Date().toISOString().slice(0,10)}.json`);logActivity('تم تصدير JSON');}
-function triggerImportBackup(){const i=$('backupFileInput');i.value='';i.click();}
-function handleImportBackup(e){const f=e.target.files?.[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(String(r.result));if(!applyBackup(d))return showToast('ملف غير صالح');renderProduction();renderCustomers();renderStock();renderTrash();renderNotifications();if(d.activePage)showPage(d.activePage);logActivity('تم استيراد النسخة الاحتياطية');}catch{showToast('تعذر قراءة الملف');}};r.readAsText(f,'utf-8');}
-function resetDemo(){['tf_sections','tf_tasks','tf_customers','tf_customer_orders','tf_stock','tf_custom_pages','tf_colors','tf_drive_links','tf_trash','tf_notifications','tf_active_page','tf_last_exported_at','tf_page_bg'].forEach(k=>{try{localStorage.removeItem(k);}catch{}});location.reload();}
+function exportBackupJson(){if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');downloadFile(new Blob([JSON.stringify(buildBackup(),null,2)],{type:'application/json;charset=utf-8'}),`company_backup_${new Date().toISOString().slice(0,10)}.json`);logActivity('تم تصدير JSON');}
+function triggerImportBackup(){if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');const i=$('backupFileInput');i.value='';i.click();}
+function handleImportBackup(e){if(!getPerms().canAccessDevTools)return;const f=e.target.files?.[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(String(r.result));if(!applyBackup(d))return showToast('ملف غير صالح');renderProduction();renderCustomers();renderStock();renderTrash();renderDeleteRequests();renderNotifications();applyRolePermissionsUI();if(d.activePage)showPage(d.activePage);logActivity('تم استيراد النسخة الاحتياطية');}catch{showToast('تعذر قراءة الملف');}};r.readAsText(f,'utf-8');}
 
 function updateUserBadge(){
-  const b=$('currentUserBadge'),l=$('logoutBtn'),inv=$('inviteBtn');
-  if(!currentProfile){b.hidden=l.hidden=true;inv.hidden=false;return;}
-  const r=normalizeRole(currentProfile.role);b.textContent=ROLE_LABELS[r]||'موظف';b.hidden=l.hidden=false;inv.hidden=r!=='admin';
+  const b=$('currentUserBadge'),l=$('logoutBtn');
+  if(!currentProfile){b.hidden=l.hidden=true;return;}
+  const r=normalizeRole(currentProfile.role);b.textContent=ROLE_LABELS[r]||'موظف';b.hidden=l.hidden=false;
 }
 function scheduleCloudSave(){if(!supabaseClient||!currentProfile||isApplyingCloudState)return;clearTimeout(cloudSyncTimer);cloudSyncTimer=setTimeout(pushStateToCloud,600);}
 async function pushStateToCloud(){try{const{error}=await supabaseClient.from('app_state').upsert({id:CLOUD_STATE_ID,data:buildBackup(),updated_at:new Date().toISOString()});if(error)showToast('تعذر المزامنة');}catch{showToast('خطأ في الاتصال بالسحابة');}}
-async function pullStateFromCloud(){try{const{data,error}=await supabaseClient.from('app_state').select('data').eq('id',CLOUD_STATE_ID).maybeSingle();if(error||!data?.data)return;isApplyingCloudState=true;applyBackup(data.data);renderProduction();renderCustomers();renderStock();renderTrash();renderNotifications();}finally{isApplyingCloudState=false;}}
-function subscribeCloudRealtime(){if(!supabaseClient||cloudChannel)return;cloudChannel=supabaseClient.channel('company-app-state').on('postgres_changes',{event:'*',schema:'public',table:'app_state',filter:`id=eq.${CLOUD_STATE_ID}`},p=>{if(!p?.new?.data)return;isApplyingCloudState=true;applyBackup(p.new.data);renderProduction();renderCustomers();renderStock();renderTrash();renderNotifications();isApplyingCloudState=false;showToast('تم التحديث من السحابة');}).subscribe();}
-async function loadUserProfile(u){try{const{data,error}=await supabaseClient.from('user_profiles').select('id,email,role,assigned_sections').eq('id',u.id).maybeSingle();if(error||!data)return{id:u.id,email:u.email,role:'worker',assigned_sections:[]};return{...data,role:normalizeRole(data.role)};}catch{return{id:u.id,email:u.email,role:'worker',assigned_sections:[]};}}
+async function pullStateFromCloud(){try{const{data,error}=await supabaseClient.from('app_state').select('data').eq('id',CLOUD_STATE_ID).maybeSingle();if(error||!data?.data)return;isApplyingCloudState=true;applyBackup(data.data);renderProduction();renderCustomers();renderStock();renderTrash();renderDeleteRequests();renderNotifications();applyRolePermissionsUI();}finally{isApplyingCloudState=false;}}
+function subscribeCloudRealtime(){if(!supabaseClient||cloudChannel)return;cloudChannel=supabaseClient.channel('company-app-state').on('postgres_changes',{event:'*',schema:'public',table:'app_state',filter:`id=eq.${CLOUD_STATE_ID}`},p=>{if(!p?.new?.data)return;isApplyingCloudState=true;applyBackup(p.new.data);renderProduction();renderCustomers();renderStock();renderTrash();renderDeleteRequests();renderNotifications();applyRolePermissionsUI();isApplyingCloudState=false;showToast('تم التحديث من السحابة');}).subscribe();}
+async function loadUserProfile(u){try{const{data,error}=await supabaseClient.from('user_profiles').select('id,email,role,assigned_sections').eq('id',u.id).maybeSingle();if(error||!data)return{id:u.id,email:u.email,role:'staff',assigned_sections:[]};return{...data,role:normalizeRole(data.role)};}catch{return{id:u.id,email:u.email,role:'staff',assigned_sections:[]};}}
 function showAuthMessage(id,msg,isErr=true){const e=$(id);e.textContent=msg;e.classList.toggle('show',Boolean(msg));e.style.background=(!isErr&&msg)?'#e8f7ef':'';e.style.color=(!isErr&&msg)?'#166534':'';}
 function showForgotPassword(){
-  $('authError').classList.remove('show');
-  $('forgotPasswordPanel').hidden=false;
-  $('newPasswordPanel').hidden=true;
-  $('authPassword').hidden=true;
-  $('authPassword').previousElementSibling.hidden=true;
-  $('authSubmitBtn').parentElement.hidden=true;
-  $('forgotPasswordLink').hidden=true;
-  $('authEmail').hidden=false;
-  $('authEmail').previousElementSibling.hidden=false;
+  $('authError').classList.remove('show');$('forgotPasswordPanel').hidden=false;$('newPasswordPanel').hidden=true;
+  $('authPasswordRow').hidden=true;$('authPassword').previousElementSibling.hidden=true;$('authSubmitWrap').hidden=true;$('forgotPasswordLink').hidden=true;
+  $('authEmail').hidden=false;$('authEmail').previousElementSibling.hidden=false;
 }
-function showLoginForm(){$('forgotPasswordPanel').hidden=$('newPasswordPanel').hidden=true;$('forgotPasswordLink').hidden=false;$('authSubmitBtn').parentElement.hidden=false;$('authEmail').hidden=$('authPassword').hidden=false;$('authEmail').previousElementSibling.hidden=$('authPassword').previousElementSibling.hidden=false;}
-function showNewPasswordForm(){$('forgotPasswordPanel').hidden=true;$('authSubmitBtn').parentElement.hidden=$('forgotPasswordLink').hidden=true;$('authEmail').hidden=$('authPassword').hidden=true;$('authEmail').previousElementSibling.hidden=$('authPassword').previousElementSibling.hidden=true;$('newPasswordPanel').hidden=false;}
+function showLoginForm(){
+  $('forgotPasswordPanel').hidden=$('newPasswordPanel').hidden=true;$('forgotPasswordLink').hidden=false;$('authSubmitWrap').hidden=false;
+  $('authEmail').hidden=$('authPasswordRow').hidden=false;$('authEmail').previousElementSibling.hidden=$('authPassword').previousElementSibling.hidden=false;
+}
+function showNewPasswordForm(){
+  $('forgotPasswordPanel').hidden=true;$('authSubmitWrap').hidden=$('forgotPasswordLink').hidden=true;
+  $('authEmail').hidden=$('authPasswordRow').hidden=true;$('authEmail').previousElementSibling.hidden=$('authPassword').previousElementSibling.hidden=true;$('newPasswordPanel').hidden=false;
+}
 async function sendPasswordResetEmail(){
-  const email=$('authEmail').value.trim();
-  const btn=$('sendResetLinkBtn');
-
-  showAuthMessage('resetRequestMessage','');
-
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
-    return showAuthMessage('resetRequestMessage','أدخل بريداً إلكترونياً صحيحاً.');
-
-  if(!supabaseClient)
-    return showAuthMessage('resetRequestMessage','الربط مع Supabase غير مهيأ بعد. أعد تحميل الصفحة.');
-
+  const email=$('authEmail').value.trim(),btn=$('sendResetLinkBtn');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return showAuthMessage('resetRequestMessage','أدخل بريداً إلكترونياً صحيحاً.');
   btn.disabled=true;
-
   try{
-    const redirectTo=new URL('./',window.location.href).href;
-    const {error}=await supabaseClient.auth.resetPasswordForEmail(
-      email,{redirectTo}
-    );
-
-    if(error) throw error;
-
-    showAuthMessage(
-      'resetRequestMessage',
-      'تم إرسال طلب إعادة الضبط إلى Supabase. راجع Inbox و Spam (وإذا لم تصل فالمشكلة من SMTP/حد الإرسال في Supabase).',
-      false
-    );
-  }catch(err){
-    showAuthMessage(
-      'resetRequestMessage',
-      'فشل الإرسال: '+(err?.message||'خطأ غير معروف')
-    );
-  }finally{
-    btn.disabled=false;
-  }
+    const redirectTo=window.location.origin+(window.location.pathname.replace(/\/index\.html$/i,'/')||'/');
+    const{error}=await supabaseClient.auth.resetPasswordForEmail(email,{redirectTo});
+    if(error)throw error;
+    showAuthMessage('resetRequestMessage','تم إرسال رابط إعادة الضبط إن كان البريد مسجلاً. راجع بريدك.',false);
+  }catch(err){showAuthMessage('resetRequestMessage','فشل الإرسال: '+(err.message||'خطأ غير معروف'));}
+  finally{btn.disabled=false;}
 }
 async function saveNewPassword(){
   const p=$('newPassword').value,c=$('confirmNewPassword').value,btn=$('saveNewPasswordBtn');
@@ -1521,7 +1508,7 @@ async function signInCloud(){
   const email=$('authEmail').value.trim(),password=$('authPassword').value;showAuthMessage('authError','');
   if(!supabaseClient)return showAuthMessage('authError','الربط مع Supabase غير متاح.');
   const{data,error}=await supabaseClient.auth.signInWithPassword({email,password});if(error)return showAuthMessage('authError','بيانات الدخول غير صحيحة.');
-  currentProfile=await loadUserProfile(data.user);updateUserBadge();renderProduction();$('authGate').hidden=true;await pullStateFromCloud();renderProduction();subscribeCloudRealtime();
+  currentProfile=await loadUserProfile(data.user);updateUserBadge();applyRolePermissionsUI();renderProduction();$('authGate').hidden=true;await pullStateFromCloud();renderProduction();subscribeCloudRealtime();
 }
 async function signOutCloud(){if(supabaseClient)await supabaseClient.auth.signOut();currentProfile=null;updateUserBadge();$('authGate').hidden=false;}
 async function initCloudAuth(){
@@ -1529,11 +1516,12 @@ async function initCloudAuth(){
   supabaseClient=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
   supabaseClient.auth.onAuthStateChange((ev,s)=>{if(ev==='PASSWORD_RECOVERY'&&s){$('authGate').hidden=false;showNewPasswordForm();}});
   const{data}=await supabaseClient.auth.getSession();
-  if(data?.session?.user){currentProfile=await loadUserProfile(data.session.user);updateUserBadge();$('authGate').hidden=true;await pullStateFromCloud();subscribeCloudRealtime();}
+  if(data?.session?.user){currentProfile=await loadUserProfile(data.session.user);updateUserBadge();applyRolePermissionsUI();$('authGate').hidden=true;await pullStateFromCloud();subscribeCloudRealtime();}
   else $('authGate').hidden=false;
 }
-function openInviteModal(){if(currentProfile&&normalizeRole(currentProfile.role)!=='admin')return showToast('متاح للمدير فقط');$('inviteFeedback').textContent='';$('inviteEmail').value='';showModal('inviteModal');}
+function openInviteModal(){if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');$('inviteFeedback').textContent='';$('inviteEmail').value='';showModal('inviteModal');}
 async function sendWorkerInvite(){
+  if(!getPerms().canAccessDevTools)return showToast('متاح للمدير فقط');
   const email=$('inviteEmail').value.trim().toLowerCase(),role=normalizeRole($('inviteRole').value),f=$('inviteFeedback');
   if(!email.includes('@'))return(f.textContent='أدخل بريداً صحيحاً.');
   f.textContent='جارٍ الإرسال...';
@@ -1547,12 +1535,30 @@ const toggleTheme=()=>applyTheme(document.documentElement.getAttribute('data-the
 const emb=$('app-embedded-data');
 if(emb?.textContent?.trim()){try{const ed=JSON.parse(emb.textContent.trim()),lt=Date.parse(readStorage('tf_last_exported_at','')||''),et=Date.parse(ed?.exportedAt||'');if(ed&&(!localStorage.getItem('tf_tasks')||(Number.isFinite(et)&&(!Number.isFinite(lt)||et>lt))))applyBackup(ed);}catch{}}
 loadData();
-closeTopMenu();
-closePageMenu();
-openSectionMenuId=null;
+closeTopMenu();closePageMenu();openSectionMenuId=null;
 initCloudAuth();
 try{const sp=localStorage.getItem('tf_active_page');if(sp)showPage(sp);}catch{}
 applyTheme((()=>{try{const s=localStorage.getItem('company_theme');if(s==='dark'||s==='light')return s;}catch{}return matchMedia?.('(prefers-color-scheme: dark)').matches?'dark':'light';})());
-</script>
 
+(()=>{
+  let active=null;
+  const blocked='button,a,input,select,textarea,[contenteditable="true"],.card,.modal,.menu,.dropdown';
+  document.addEventListener('pointerdown',e=>{
+    if(e.pointerType!=='mouse'||e.button!==0)return;
+    const board=e.target.closest('.board');
+    if(!board||e.target.closest(blocked))return;
+    active={board,startX:e.clientX,startScroll:board.scrollLeft,moved:false};
+    board.classList.add('is-mouse-dragging');
+    try{board.setPointerCapture(e.pointerId)}catch{}
+  });
+  document.addEventListener('pointermove',e=>{
+    if(!active)return;
+    const dx=e.clientX-active.startX;
+    if(Math.abs(dx)>3)active.moved=true;
+    if(active.moved){e.preventDefault();active.board.scrollLeft=active.startScroll-dx;}
+  },{passive:false});
+  const stop=()=>{if(!active)return;active.board.classList.remove('is-dragging-item');active=null;};
+  document.addEventListener('pointerup',stop);document.addEventListener('pointercancel',stop);document.addEventListener('lostpointercapture',stop,true);
+})();
+</script>
 </body></html>
